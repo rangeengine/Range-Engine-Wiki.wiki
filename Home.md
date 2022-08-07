@@ -1,3 +1,3 @@
 Range Game Engine Wiki!
 
-[Release Notes](https://github.com/UPBGE/blender/wiki/Release-notes)
+[Release Notes](https://github.com/EndSSgamesStudio/Range-Engine-Wiki/wiki/Release-notes)
