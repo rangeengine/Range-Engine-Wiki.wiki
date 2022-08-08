@@ -32,17 +32,52 @@ args = OrderedDict({
 ### Example 02
 To do!
 
+## Components Header
+To DO!
+
+## Reordering of components
+Image Here!
+
+You can arrange the order of components in the object, created by @Mysticfall and ported to RanGE.
+
 ## Repeat For in delay sensor
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1005971961278636152/repeatFor.png)
 
 Number of times the sensor will repeat before stopping.
 
+## Smooth movement for Character Physics
+To DO!
+
+## Jump direction for Character Physics
+To DO!
+
+## PhysicsCullingVelocity and NoComponents Culling
+To DO!
+
+## Area lamps
+To DO!
+
+## worldScalingObject now influence to obstacleSimulation
+To DO!
+
+## New Mouse events
+To DO!
+
+## Object Physics Friction
+To DO!
+
 ## New Game Profiler Visual
 Image Here! []
 
-now with a new look for better viewing
+now with a new look for better viewing.
+
+## New splash screen layout
+Imagem Here! []
 
 ## Bugs fixed
 - Fix Character Physics sliding. (see [98efecd4b9fb297d3fbca9e8dd283eb864a08c09](https://github.com/EndSSgamesStudio/Range-Engine/commit/98efecd4b9fb297d3fbca9e8dd283eb864a08c09))
-- Fix Crash when trying to create a texture in texture node. (see [3ad4e7a317f249dff2231b68e7e4216bff36cbda](https://github.com/EndSSgamesStudio/Range-Engine/commit/3ad4e7a317f249dff2231b68e7e4216bff36cbda))
+- Fix crash when trying to create a texture in texture node. (see [3ad4e7a317f249dff2231b68e7e4216bff36cbda](https://github.com/EndSSgamesStudio/Range-Engine/commit/3ad4e7a317f249dff2231b68e7e4216bff36cbda))
 - Fix python components does not respect logic flag. (see [50d5d25b9cfe043c2b216ccdf3ddaf42a76c3cd2](https://github.com/EndSSgamesStudio/Range-Engine/commit/50d5d25b9cfe043c2b216ccdf3ddaf42a76c3cd2))
+- Fix cubemap seam and normal artefact. (see [eafcfe6b99e61328486fd1e23a594aa4ba3af938](https://github.com/EndSSgamesStudio/Range-Engine/commit/eafcfe6b99e61328486fd1e23a594aa4ba3af938))
+- Fix property value ignored by getScreenRay(). (see [f9f8e6adb639ef65be5c4c2c149fec5b4fd50cd0](https://github.com/EndSSgamesStudio/Range-Engine/commit/f9f8e6adb639ef65be5c4c2c149fec5b4fd50cd0))
+- Fix inverted normal issue. (see [6b2e9fe917d917f6a326facac98d380a93e9b9cb](https://github.com/EndSSgamesStudio/Range-Engine/commit/6b2e9fe917d917f6a326facac98d380a93e9b9cb))
