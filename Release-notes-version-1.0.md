@@ -20,7 +20,9 @@ own.resolution = 5
 ## Icons in python components
 Image Here! []
 
-Adding icons to components is very simple, at the beginning of args in components add the key "C_Icons" and the value put the name of the icon you want to insert (like: "C_Icons" : "BLENDER").
+Adding icons to components is very simple, at the beginning of args in components add the key "C_Icons" and the value put the name of the icon you want to insert (like: "C_Icons" : "BLENDER") then use **"+"** to separate one icon from another.
+
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1006589338114601001/Screenshot_3.png)
 
 ### Example 01
 ```python
@@ -30,10 +32,32 @@ args = OrderedDict({
 ```
 
 ### Example 02
-To do!
+```python
+from bge import *
+from collections import OrderedDict
+
+class Component(types.KX_PythonComponent):
+    # Put your arguments here of the format ("key", default_value).
+    # These values are exposed to the UI.
+    args = OrderedDict([
+    ("C_Icons", "BLENDER+QUESTION"),
+    ("Key", "Value")
+    ])
+
+    def start(self, args):
+        # Put your initialization code here, args stores the values from the UI.
+        # self.object is the owner object of this component.
+        pass
+        
+
+    def update(self):
+        # Put your code executed every logic step here.
+        # self.object is the owner object of this component.
+        pass
+```
 
 ## Components Header
-To DO!
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1006601551953010779/Header2.png)
 
 ## Reordering of components
 Image Here!
