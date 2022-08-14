@@ -70,7 +70,18 @@ You can arrange the order of components in the object, created by @Mysticfall an
 Number of times the sensor will repeat before stopping.
 
 ## Smooth movement for Character Physics
-To DO!
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1008189369770844260/SmoothMov.gif)
+
+smooth movement implemented in CharacterPhysics.
+
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1008189370118963331/SmoothMovValue.png)
+
+### Example 01
+```python
+def start(self, args):
+    self.character = constraints.getCharacter(self.object)
+    self.c.walkDirection = [0, 0.1, 0]
+```
 
 ## Jump direction for Character Physics
 To DO!
