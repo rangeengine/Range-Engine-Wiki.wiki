@@ -60,7 +60,7 @@ class Component(types.KX_PythonComponent):
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1006601551953010779/Header2.png)
 
 ## Reordering of components
-Image Here!
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326140375040/ReoderComp.gif)
 
 You can arrange the order of components in the object, created by @Mysticfall and ported to RanGE.
 
@@ -84,7 +84,8 @@ def start(self, args):
 ```
 
 ## Jump direction for Character Physics
-To DO!
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326454943774/JumpDir.png)
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326777921566/JumpDirGif.gif)
 
 ## PhysicsCullingVelocity and NoComponents Culling
 To DO!
@@ -96,10 +97,10 @@ To DO!
 To DO!
 
 ## New Mouse events
-To DO!
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887325750296626/newMouseEvnt.png)
 
 ## Object Physics Friction
-To DO!
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887327084093560/Friction.gif)
 
 ## New Game Profiler Visual
 Image Here! []
