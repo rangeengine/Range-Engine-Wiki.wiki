@@ -88,13 +88,13 @@ def start(self, args):
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326777921566/JumpDirGif.gif)
 
 ## PhysicsCullingVelocity and NoComponents Culling
-To DO!
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1010030371397718036/ActivityCull.png)
 
 ## Area lamps
 To DO!
 
 ## worldScalingObject now influence to obstacleSimulation
-To DO!
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1010033599988375674/OBsSim.gif)
 
 ## New Mouse events
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887325750296626/newMouseEvnt.png)
@@ -106,9 +106,6 @@ To DO!
 Image Here! []
 
 now with a new look for better viewing.
-
-## New splash screen layout
-Imagem Here! []
 
 ## Bugs fixed
 - Fix Character Physics sliding. (see [98efecd4b9fb297d3fbca9e8dd283eb864a08c09](https://github.com/EndSSgamesStudio/Range-Engine/commit/98efecd4b9fb297d3fbca9e8dd283eb864a08c09))
