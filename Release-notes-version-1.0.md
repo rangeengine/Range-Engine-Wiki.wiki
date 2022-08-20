@@ -59,8 +59,10 @@ class Component(types.KX_PythonComponent):
 You can organize your components with components header.
 
 to use create a **key: "C_Header 0" value: "HeaderName"**.
+
 then, if you want to use more than one header in the component, **add +1 to the C_Header, ex: "C_Header 0", "C_Header 1", "C_Header 2"**.
-You can put a custom icon in the Header, just add **/iconName** in **key**, ex: ("C_Header 0/IconName", "Value")
+
+You can put a custom icon in the Header, just add **/iconName** in **key**, ex: ("C_Header 0/IconName", "Value").
 
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1006601551953010779/Header2.png)
 
