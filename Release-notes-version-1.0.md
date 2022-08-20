@@ -18,7 +18,6 @@ own.resolution = 5
 ```
 
 ## Icons in python components
-Image Here! []
 
 Adding icons to components is very simple, at the beginning of args in components add the key "C_Icons" and the value put the name of the icon you want to insert (like: "C_Icons" : "BLENDER") then use **"+"** to separate one icon from another.
 
@@ -57,7 +56,44 @@ class Component(types.KX_PythonComponent):
 ```
 
 ## Components Header
+You can organize your components with components header.
+
+to use create a **key: "C_Header 0" value: "HeaderName"**.
+then, if you want to use more than one header in the component, **add +1 to the C_Header, ex: "C_Header 0", "C_Header 1", "C_Header 2"**.
+You can put a custom icon in the Header, just add **/iconName** in **key**, ex: ("C_Header 0/IconName", "Value")
+
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1006601551953010779/Header2.png)
+
+### Component Example
+```python
+from bge import *
+from collections import OrderedDict
+
+class Component(types.KX_PythonComponent):
+    # Put your arguments here of the format ("key", default_value).
+    # These values are exposed to the UI.
+    args = OrderedDict([
+    ("C_Icons", "BLENDER+QUESTION"),
+    ("C_Header 0", "Parameters"),
+    ("Key", "Value"),
+    
+    ("C_Header 1/SCRIPTWIN", "Parameters With Icon"),
+    ("String", "Value2"),
+    ("Bool", False),
+    ("List", {"ListValue1", "ListValue2", "ListValue3", "ListValue4"})
+    ])
+
+    def start(self, args):
+        # Put your initialization code here, args stores the values from the UI.
+        # self.object is the owner object of this component.
+        pass
+        
+
+    def update(self):
+        # Put your code executed every logic step here.
+        # self.object is the owner object of this component.
+        pass
+```
 
 ## Reordering of components
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326140375040/ReoderComp.gif)
@@ -84,8 +120,16 @@ def start(self, args):
 ```
 
 ## Jump direction for Character Physics
+Good for directing jump movement.
+
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326454943774/JumpDir.png)
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326777921566/JumpDirGif.gif)
+
+# Example
+```python
+self.character = constraints.getCharacter(self.object)
+self.character.jumpDirection = [0, 1, 1]
+```
 
 ## PhysicsCullingVelocity and NoComponents Culling
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1010030371397718036/ActivityCull.png)
@@ -94,10 +138,23 @@ def start(self, args):
 To DO!
 
 ## worldScalingObject now influence to obstacleSimulation
+Now obstacle Simulation size influences with object Scaling, great for objects instantiated with different sizes.
+
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1010033599988375674/OBsSim.gif)
 
 ## New Mouse events
+More mouse inputs
+
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887325750296626/newMouseEvnt.png)
+
+### To get in python scripts
+
+```python
+[events.LEFTTHUMBMOUSE]
+[events.RIGHTTHUMBMOUSE]
+[events.BUTTON6MOUSE]
+[events.BUTTON7MOUSE]
+```
 
 ## Object Physics Friction
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887327084093560/Friction.gif)
@@ -106,6 +163,14 @@ To DO!
 Image Here! []
 
 now with a new look for better viewing.
+
+## LayerWeight
+Now you can control the layer weight of each layer, allowing for more complex animations.
+
+```python
+KX_GameObject.setActionLayerWeight(layer, weight)
+```
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1010351723199606895/layerWheight.gif)
 
 ## Bugs fixed
 - Fix Character Physics sliding. (see [98efecd4b9fb297d3fbca9e8dd283eb864a08c09](https://github.com/EndSSgamesStudio/Range-Engine/commit/98efecd4b9fb297d3fbca9e8dd283eb864a08c09))
