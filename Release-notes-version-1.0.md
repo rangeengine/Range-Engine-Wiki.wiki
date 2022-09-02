@@ -1,5 +1,4 @@
-Temporary image
-[[https://github.com/UPBGE/Images/blob/master/0.2.5/release_b.png|alt=]]
+[[https://cdn.discordapp.com/attachments/745764475080147044/1015391808433430558/Range1.0.png|alt=]]
 
 # Changes in first release 1.0
 Version based on upbge 0.2.5b
@@ -137,7 +136,10 @@ self.character.jumpDirection = [0, 1, 1]
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1010030371397718036/ActivityCull.png)
 
 ## Area lamps
-To DO!
+Now the area lamp works! make your game more beautiful with it.
+
+![](https://cdn.discordapp.com/attachments/745764475080147044/1015369453665525830/arealight.png)
+
 
 ## worldScalingObject now influence to obstacleSimulation
 Now obstacle Simulation size influences with object Scaling, great for objects instantiated with different sizes.
@@ -173,7 +175,8 @@ Now you can control the layer weight of each layer, allowing for more complex an
 KX_GameObject.setActionLayerWeight(layer, weight)
 ```
 ![](https://cdn.discordapp.com/attachments/1000581051191668787/1010351723199606895/layerWheight.gif)
-
+## Interface Changes
+- Interface started to be optimized and some layout changes.
 ## Bugs fixed
 - Fix Character Physics sliding. (see [98efecd4b9fb297d3fbca9e8dd283eb864a08c09](https://github.com/EndSSgamesStudio/Range-Engine/commit/98efecd4b9fb297d3fbca9e8dd283eb864a08c09))
 - Fix crash when trying to create a texture in texture node. (see [3ad4e7a317f249dff2231b68e7e4216bff36cbda](https://github.com/EndSSgamesStudio/Range-Engine/commit/3ad4e7a317f249dff2231b68e7e4216bff36cbda))
