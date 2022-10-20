@@ -175,6 +175,15 @@ More mouse inputs
 
 now with a new look for better viewing.
 
+## New Python Joystick Functions
+```python
+SCA_PythonJoystick.duration
+SCA_PythonJoystick.strengthLeft
+SCA_PythonJoystick.strengthRight
+SCA_PythonJoystick.isVibrating
+SCA_PythonJoystick.hasVibration
+```
+
 ## Misc changes
 - Added **bge.app.range_version** - The Range version as a tuple of 2 ints, eg. (1, 0).
 - Added **bge.app.upbge_version_string** - The Range version formatted as a string, eg. “1.0”.
