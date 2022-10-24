@@ -42,8 +42,18 @@ _Teleport example_
 
 ![](https://cdn.discordapp.com/attachments/481036814539292674/1032117759909318656/GIF_18-10-2022_23-24-31.gif)
 
-## Bugs fixed
-ToDo!
+## Bug Fixes
+- Fix critical crash on startup. (see [1b2a9af](https://github.com/rangeengine/Range-Engine/commit/1b2a9af))
+- Fix invalid exception used in 'rna_xml'. (see [a12124e](https://github.com/rangeengine/Range-Engine/commit/a12124e))
+- Fix T86765: Custom properties are included in __dir__ (see [93d78df](https://github.com/rangeengine/Range-Engine/commit/93d78df))
+- Fix memory leak in IDPropertyGroup.pop() (see [93d78df](https://github.com/rangeengine/Range-Engine/commit/93d78df))
+
 
 ## Misc changes
-ToDo!
+- Remove CM_Warning() no sound datablock. (see [6764df5](https://github.com/rangeengine/Range-Engine/commit/6764df5))
+- Resources: Remove small splash screen image variant. (see [965727e](https://github.com/rangeengine/Range-Engine/commit/965727e))
+- Remove string version in Window Title. (see [b99e089](https://github.com/rangeengine/Range-Engine/commit/b99e089))
+- Add new parameters to layout.separator(). (see [6764df5](https://github.com/rangeengine/Range-Engine/commit/6764df5))
+- UI: support drawing panels from multiple contexts. (see [f958f30](https://github.com/rangeengine/Range-Engine/commit/f958f30))
+- Cleanup/Windows: Separate out the MS-CRT into a subfolder. (see [e6142b3](https://github.com/rangeengine/Range-Engine/commit/e6142b3))
+- Move engine type to properties_render (see [39409a4](https://github.com/rangeengine/Range-Engine/commit/39409a4))
