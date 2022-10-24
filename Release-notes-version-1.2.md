@@ -3,7 +3,7 @@
 # Changes in Range Game Engine 1.2
 
 ## Python 3.10
-RanGE 1.2 has the latest stable version of python with all new features and improvements.
+RanGE 1.2 has the latest stable version of python with all new features and improvements. **Added Postponed annotations support.**
 ![](https://cdn.discordapp.com/attachments/745764475080147044/1033944853450596423/unknown.png)
 
 ## GameEngine DeltaTime
@@ -33,6 +33,15 @@ Now there is a new method to create a mouselook, using mouseDelta, one of the mo
 ![](https://cdn.discordapp.com/attachments/745764475080147044/1033956740556922950/NewMouseLook.gif)
 
 _Without the famous sliding bug when creating a mouseLook or something like that._
+
+## SetPosition in motionActuator
+Useful for placing objects or the character in specific places
+![](https://cdn.discordapp.com/attachments/1000581051191668787/1032093526588149810/GIF_18-10-2022_21-48-35.gif)
+
+_Teleport example_
+
+![](https://cdn.discordapp.com/attachments/481036814539292674/1032117759909318656/GIF_18-10-2022_23-24-31.gif)
+
 ## Bugs fixed
 ToDo!
 
