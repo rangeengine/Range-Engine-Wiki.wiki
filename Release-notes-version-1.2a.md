@@ -1,59 +1,31 @@
-[[https://cdn.discordapp.com/attachments/745764475080147044/1033944085129592862/unknown.png|alt=]]
+[[https://cdn.discordapp.com/attachments/1000581051191668787/1041097568085622794/RangeEngine12a.png|alt=]]
 
-# Changes in Range Game Engine 1.2
-
-## Python 3.10
-RanGE 1.2 has the latest stable version of python with all new features and improvements. **Added Postponed annotations support.**
-![](https://cdn.discordapp.com/attachments/745764475080147044/1033944853450596423/unknown.png)
-
-## GameEngine DeltaTime
-You can now apply framerate independence.  **We recommend starting using this in your games from now on.**
-```diff
-- Warning: DeltaTime was also applied to logic bricks in motionActuator. this will change your speed to the time scale. 
-- So it's normal when migrating your project the character to be very slow.
-```
-
-![](https://cdn.discordapp.com/attachments/745764475080147044/1033950508534206554/DeltaTimeV3.gif)
-
-## Enable/Disable Python Component Execution in interface
-**Extremely useful for debug your game.**
-
-![](https://cdn.discordapp.com/attachments/745764475080147044/1033951502500368414/PythonComponentExecButton.gif)
-
-## Range Armor
-Finally a new exporter integrated into the engine.
-You can export your game to several different platforms at once (Windows64, Windows32 and Linux).
-
-_RangeArmor is a fork to the BGArmor project._
-![](https://cdn.discordapp.com/attachments/745764475080147044/1033952133076226048/RangeArmor.gif)
-
-## New MouseLook Method
-Now there is a new method to create a mouselook, using mouseDelta, one of the most current ways to make a mouselook. only 3 lines are needed to create!
-
-![](https://cdn.discordapp.com/attachments/745764475080147044/1033956740556922950/NewMouseLook.gif)
-
-_Without the famous sliding bug when creating a mouseLook or something like that._
-
-## SetPosition in motionActuator
-Useful for placing objects or the character in specific places
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1032093526588149810/GIF_18-10-2022_21-48-35.gif)
-
-_Teleport example_
-
-![](https://cdn.discordapp.com/attachments/481036814539292674/1032117759909318656/GIF_18-10-2022_23-24-31.gif)
+# Changes in Range Game Engine 1.2a
+`Dedicated version to fix 1.2 issues.`
 
 ## Bug Fixes
-- Fix critical crash on startup. (see [1b2a9af](https://github.com/rangeengine/Range-Engine/commit/1b2a9af))
-- Fix invalid exception used in 'rna_xml'. (see [a12124e](https://github.com/rangeengine/Range-Engine/commit/a12124e))
-- Fix T86765: Custom properties are included in __dir__ (see [93d78df](https://github.com/rangeengine/Range-Engine/commit/93d78df))
-- Fix memory leak in IDPropertyGroup.pop() (see [93d78df](https://github.com/rangeengine/Range-Engine/commit/93d78df))
-
+- Fix Linux compile error (see [3447ebf](https://github.com/rangeengine/Range-Engine/commit/3447ebf))
+- Fix RangeArmor in gameengine on Linux. (see [cdb3415](https://github.com/rangeengine/Range-Engine/commit/cdb3415))
+- Fix additive movement in CharacterActuator. (see [0c72cb4](https://github.com/rangeengine/Range-Engine/commit/0c72cb4))
+- Fix strange behavior in CharacterActuator. (see [0b5301e](https://github.com/rangeengine/Range-Engine/commit/0b5301e))
+- Fix SCA_PythonMouse::Recenter() mouse drift. (see [3c0363d](https://github.com/rangeengine/Range-Engine/commit/3c0363d))
+- Fix broken BLI_STATIC_ASSERT. (see [50e2662](https://github.com/rangeengine/Range-Engine/commit/50e2662))
+- Fix old version project comes with all components disabled. (see [8f1c486](https://github.com/rangeengine/Range-Engine/commit/8f1c486))
+- Fix .fbx .obj import/export. (see [d52a8bf](https://github.com/rangeengine/Range-Engine/commit/d52a8bf))
+- Fix Add Torus. (see [0e5f95c](https://github.com/rangeengine/Range-Engine/commit/0e5f95c))
+- Fix python dll. (see [a5c32d3](https://github.com/rangeengine/Range-Engine/commit/a5c32d3))
+- Fix critical crash on startup #2. (see [5730d18](https://github.com/rangeengine/Range-Engine/commit/5730d18))
+- Fix T88813: Scalable allocator not used on win10. (see [405ed66](https://github.com/rangeengine/Range-Engine/commit/405ed66))
+- Fix some issues on MotionActuator. (see [0018b23](https://github.com/rangeengine/Range-Engine/commit/0018b23))
+- Fix very OLD warnings in KX_FontObject (see [3c7a31b](https://github.com/rangeengine/Range-Engine/commit/3c7a31b))
+- Fix Cycles (see [4df3730](https://github.com/rangeengine/Range-Engine/commit/4df3730))
 
 ## Misc changes
-- Remove CM_Warning() no sound datablock. (see [6764df5](https://github.com/rangeengine/Range-Engine/commit/6764df5))
-- Resources: Remove small splash screen image variant. (see [965727e](https://github.com/rangeengine/Range-Engine/commit/965727e))
-- Remove string version in Window Title. (see [b99e089](https://github.com/rangeengine/Range-Engine/commit/b99e089))
-- Add new parameters to layout.separator(). (see [6764df5](https://github.com/rangeengine/Range-Engine/commit/6764df5))
-- UI: support drawing panels from multiple contexts. (see [f958f30](https://github.com/rangeengine/Range-Engine/commit/f958f30))
-- Cleanup/Windows: Separate out the MS-CRT into a subfolder. (see [e6142b3](https://github.com/rangeengine/Range-Engine/commit/e6142b3))
-- Move engine type to properties_render (see [39409a4](https://github.com/rangeengine/Range-Engine/commit/39409a4))
+- Cleanup: pass const image data to IMB_ibImageFromMemory. (see [6f06e9c](https://github.com/rangeengine/Range-Engine/commit/6f06e9c))
+- Cleanup: Logic Bricks. (see [61fe292](https://github.com/rangeengine/Range-Engine/commit/61fe292))
+- DeltaTime To MouseLook Actuator. (see [82e13ab](https://github.com/rangeengine/Range-Engine/commit/82e13ab))
+- Gameengine deltaTime re-work. (see [a1258fb](https://github.com/rangeengine/Range-Engine/commit/a1258fb))
+- Build/Windows: Preliminary VS 2022 support. (see [caa35e8](https://github.com/rangeengine/Range-Engine/commit/caa35e8))
+- Make the movement the same as before in motionActuator. (see [6c42797](https://github.com/rangeengine/Range-Engine/commit/6c42797))
+- Move Engine Type up. (see [e22d23e](https://github.com/rangeengine/Range-Engine/commit/e22d23e))
+- Remove python component auto-execution. (see [9a28dea](https://github.com/rangeengine/Range-Engine/commit/9a28dea))
