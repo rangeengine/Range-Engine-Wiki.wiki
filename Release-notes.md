@@ -1,3 +1,6 @@
+## RanGE Version 1.4
+[Release notes 1.4](https://github.com/RafaelTavars/Range-Engine-Wiki/wiki/Release-notes-version-1.4)
+
 ## RanGE Version 1.2a
 [Release notes 1.2a](https://github.com/RafaelTavars/Range-Engine-Wiki/wiki/Release-notes-version-1.2a)
 
