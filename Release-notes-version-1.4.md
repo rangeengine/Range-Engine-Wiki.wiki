@@ -15,7 +15,7 @@ New graphical improvements that increase the quality of games made on the range 
 * Each light now contributes with a Ambient component calculated through their attenuation factor.
 * Subsurface scattering shader was completely refactored
 * to account for low and high scale light scattering.
-* and energy conservation.
+* energy conservation rework.
 * Added simple ggx model for when shaders are off.
 * Lambert Custom diffuse shader model now uses "translucency" to determine the light diffuse reflectivity.
 
@@ -53,7 +53,8 @@ Able to change the object color of the object, useful for making effects.
 ## New Debug Mode
 
 ![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/f1be0c53-863f-4e21-9f75-5117343b9f40)
-With the new debug mode it is possible to debug your game more easily in real time, there are several interesting features and functionalities in it! Debug Mode continued to receive improvements over time.
+
+With the new **debug mode** it is possible to debug your game more easily in real time, there are several interesting features and functionalities in it! Debug Mode continued to receive improvements over time.
 
 ![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/79c07f9c-4fb2-4074-b31f-da4d47dc1a0d)
 
@@ -74,15 +75,67 @@ The Physics LOD Update option causes the level of detail (LOD) of objects in the
 
 ![PhysicsLOD](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/6a3f427b-a0a2-41f8-bbeb-4e06229860f8)
 
+## Viewport Icons Support
+
+One of the cool things that changes the face of the gameengine in the preview is the support for icons in the viewport!
+
+![view3d](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/2ae8bc61-ce81-4179-ae89-98874a3a97da)
+
+**Can be customized by the user**, the images are in **2.79 > datafiles > view3d_icons**.
+
+![image_copiar](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/5041b343-524b-4b34-a238-e0e3085301d9)
+
+## Interface Changes
+
+**UI Interface** received several improvements and fixes.
+
+Thanks to the [LATE](https://codeberg.org/Flicker_i386/Legacy_Animation_Tool_Extended/commits/branch/LATE_0.1.X?page=5) project we managed to speed up the interface development process.
+
+![UserSettings_Range](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/a048eda3-65c4-4290-b56c-87cf648beeec)
+
+various other interface changes, as well as the initial decorator implementation
+
+![GIF 03-05-2023 23-01-33](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/69a4a502-ec3c-4847-b61f-8d3ade8fb95c)
+
 ## Range Protected File
 Range Engine now has a new layer of protection for files called ".rasec". This is a Range Engine exclusive file extension that offers an additional layer of security for you games, use in conjunction with Range Armor which already has support for this file type!
 
 ![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/01da0bff-537f-46e2-84c5-853751c5a468)
 
 ## New big update on Range Armor
-Range Armor has been improved with new changes across the board, it should now work in conjunction with range engine rasec files. Now exported games in the new version can offer a great improvement in the speed of initializing the games, better security and in addition to fix several bugs in the files.
+**Range Armor** has been improved with new changes across the board, it should now work in conjunction with range engine rasec files. Now exported games in the new version can offer a great improvement in the speed of initializing the games, better security and in addition to fix several bugs in the files.
 
 ![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/3b2d46c9-a83d-46db-ba50-ca8f5e2f9976)
+
+# First Official Tools
+
+## RanGE: Object Pencil
+with the object pencil it is even easier to add various objects on the terrain.
+
+![ObjectPencil](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/f1c13921-f904-4e49-8056-208c2b22b7bc)
+
+Just select the object, then click on **PickObjects**, select the terrain and click on **DrawClones**, start adding!
+
+## RanGE: Components Label
+Components Label brings the facility to register/create components. no longer need to suffer to add a component to the object.
+
+![Add](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/fddb0721-f1b6-47da-92a6-b6dc58b1521c)
+
+Add your scripts in the folder called "scripts", you can also create subfolders to organize your project.
+
+### small additions
+
+**- added bge.render.getGraphicsCardRenderer()**
+functionality requested by the Chaosfuchs supporter, This returns the graphics card name.
+
+**- added Copy Components To Selected**
+Feature requested since legacy version, but never added...
+
+![Screenshot_5](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/8152f1ee-ce8e-4e36-ba72-acb1085b2827)
+
+**- Remove SlowParent from editor**
+This is something that haunts many Devs, SlowParent in the editor. It moves the objects unwanted.
+Only removed from the editor, GameEngine code will remain.
 
 ## Misc changes
 - KX_Speaker initial support (see [b9edd6a](https://github.com/rangeengine/Range-Engine/commit/b9edd6a))
