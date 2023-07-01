@@ -8,7 +8,7 @@ New graphical improvements that increase the quality of games made on the range 
 ![12to14_Comparison](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/9dad5fc7-347d-4854-bd9a-f9794c359ceb)
 
 * Added support for 'Tangent Shading' opition to make anisotropy possible.
-* WardIso shader model uses roughness value.
+* Wardison shader model uses roughness value.
 * Phong and CookTorr shaders uses roughness input.
 * Energy conservation now uses pixel variant result instead of uniform shader inputs.
 * Equirectangular World texture ugly seam got fixed by using 'texture2DLod' glsl function.
@@ -141,7 +141,6 @@ Only removed from the editor, GameEngine code will remain.
 - KX_Speaker initial support (see [b9edd6a](https://github.com/rangeengine/Range-Engine/commit/b9edd6a))
 - Change the loading window background color (see [39d90ea](https://github.com/rangeengine/Range-Engine/commit/39d90ea))
 - UI: TAB Backend (see [b3c266f](https://github.com/rangeengine/Range-Engine/commit/b3c266f))
-- UI: Initial popover support for panels (see [c5907db](https://github.com/rangeengine/Range-Engine/commit/c5907db))
 - UI: Initial popover support for panels (see [c5907db](https://github.com/rangeengine/Range-Engine/commit/c5907db))
 - Shading: Rewrite Mapping node with dynamic inputs (see [f0e17ff](https://github.com/rangeengine/Range-Engine/commit/f0e17ff))
 - alignAxisToVect() is deprecated, now use LookAt() (see [8a3103d](https://github.com/rangeengine/Range-Engine/commit/8a3103d))
