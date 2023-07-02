@@ -3,11 +3,11 @@
 # Changes in Range Game Engine 1.4
 
 ## Shading/PBR Updates
-New graphical improvements that increase the quality of games made on the range engine!
+New graphical improvements that improve the quality of games made on Range Engine!
 
 ![12to14_Comparison](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/9dad5fc7-347d-4854-bd9a-f9794c359ceb)
 
-* Added support for 'Tangent Shading' opition to make anisotropy possible.
+* Added support for 'Tangent Shading' option to make anisotropy possible.
 * Wardison shader model uses roughness value.
 * Phong and CookTorr shaders uses roughness input.
 * Energy conservation now uses pixel variant result instead of uniform shader inputs.
