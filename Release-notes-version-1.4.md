@@ -8,6 +8,8 @@ It is able to generate correct shadows on both sides of the object.
 
 ![CastTwoSided](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/ce0acb09-ae8c-495c-8b4d-2dbc53a14af7)
 
+This technique is especially useful for vegetation, ensuring that shadows are consistent and realistic in all situations. This contributes to the immersion and overall visual quality of the game.
+
 ## Matching feature highlighted
 
 ![MatchStatement_range_example](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/de2c1a6d-3715-472a-b12e-43d13c5770d8)
@@ -19,8 +21,6 @@ Currently, while there are still no specific updates focusing on the engine inte
 ![TitleBarColor](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/9f6fcb45-6603-4486-9185-8cd002c02441)
 
 In Windows systems now has support for dark mode in window.
-
-This technique is especially useful for vegetation, ensuring that shadows are consistent and realistic in all situations. This contributes to the immersion and overall visual quality of the game.
 
 ## Shading/PBR Updates
 New graphical improvements that improve the quality of games made on Range Engine!
