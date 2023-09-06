@@ -70,6 +70,15 @@ Preview Note: Foliage Shader still has plans to be improved.
 
 ![Viewport Nodes](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/5a55e0b8-a0d5-4bea-bc1c-0f7e3ca10ca4)
 
+## Shaders changes
+- Use Roughness on more Specular shaders (see [6a37a8b](https://github.com/rangeengine/Range-Engine/commit/6a37a8b))
+- Restore Ambient equation to original (see [2f1801d](https://github.com/rangeengine/Range-Engine/commit/2f1801d))
+- Refraction and IBL code refactoring (see [1973c73](https://github.com/rangeengine/Range-Engine/commit/1973c73))
+- Hemi Lamp Shaders (see [0d93269](https://github.com/rangeengine/Range-Engine/commit/0d93269))
+- Diffuse Fresnel, Lamp Refraction, Turbidity (see [80e8b5e](https://github.com/rangeengine/Range-Engine/commit/80e8b5e))
+- Difuse Warp, Unify diffuse parameters (see [cb7977d](https://github.com/rangeengine/Range-Engine/commit/cb7977d))
+- Minnaert with more controls (see [6e28e67](https://github.com/rangeengine/Range-Engine/commit/6e28e67))
+
 ## Misc changes
 - Fix Scrollbar size on text editor (see [456eb0d](https://github.com/rangeengine/Range-Engine/commit/456eb0d))
 - Change grid width (see [a739c9f](https://github.com/rangeengine/Range-Engine/commit/a739c9f))
