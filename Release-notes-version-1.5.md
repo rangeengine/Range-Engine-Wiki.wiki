@@ -8,7 +8,7 @@
 
 The engine received several changes regarding the sky, now it supports sun as well.
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/575c0528-5253-462f-9af8-fb5c9d61197c" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/575c0528-5253-462f-9af8-fb5c9d61197c" width=80% height=80%>
 
 To have the sun in the sky just add the sun light of your scene in world_sun.
 
@@ -58,12 +58,34 @@ A good way to use it is to use the addScene() function, the newly added scene ca
 
 Now the engine has a foliage shader! The advantages of using it is that the foliage shader is via the GPU, delivering the maximum possible performance. in addition to being quick and easy to configure in any object.
 
-<img src="https://cdn.discordapp.com/attachments/1000581051191668787/1149065545682002051/FoliageDemo.gif" width=50% height=50%>
+![FoliageShaderDemo](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/16a239fc-2f98-45de-8d17-d45b43d2d9f7)
+
+Foliage Strength is the strength of movement.
+Foliage Turbulence is a movement speed.
+Randomized foliage randomizes the position of each vertex.
+
+Preview Note: Foliage Shader still has plans to be improved.
+
+## Realtime Viewport Nodes
+
+![Viewport Nodes](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/5a55e0b8-a0d5-4bea-bc1c-0f7e3ca10ca4)
 
 ## Misc changes
-- KX_Speaker initial support (see [b9edd6a](https://github.com/rangeengine/Range-Engine/commit/b9edd6a))
+- Fix Scrollbar size on text editor (see [456eb0d](https://github.com/rangeengine/Range-Engine/commit/456eb0d))
+- Change grid width (see [a739c9f](https://github.com/rangeengine/Range-Engine/commit/a739c9f))
+- View3DIcons: Improve icon rotation calculation (see [94f88b5](https://github.com/rangeengine/Range-Engine/commit/94f88b5))
+- View3DIcons: Fixes, Improved loading and new script icon (see [fe189a3](https://github.com/rangeengine/Range-Engine/commit/fe189a3))
+- Update Libs and Dynamic Runtime (see [3af426f](https://github.com/rangeengine/Range-Engine/commit/3af426f))
+- Fix Remove function redundant prefix (see [6e4fac1](https://github.com/rangeengine/Range-Engine/commit/6e4fac1))
+- Fix Missing header for size_t (see [96ab93e](https://github.com/rangeengine/Range-Engine/commit/96ab93e))
+- Add OPUS support (see [4a51902](https://github.com/rangeengine/Range-Engine/commit/4a51902))
+- UI: Improve view3D header and popover fixes (see [6fc5d36](https://github.com/rangeengine/Range-Engine/commit/6fc5d36))
+- UI: move object selector into 3D view (see [9d2062e](https://github.com/rangeengine/Range-Engine/commit/9d2062e))
+- Add multi-dimensional array conversion utility functions (see [2bf208d](https://github.com/rangeengine/Range-Engine/commit/2bf208d))
+- Text Editor: add missing highlighted "case" statement (see [e2868a5](https://github.com/rangeengine/Range-Engine/commit/e2868a5))
 
 ## Bug Fixes
-- Animation: Fix deformable objects culling (see [1827ca4](https://github.com/rangeengine/Range-Engine/commit/1827ca4))
-- Fix bpy undefined symbol (see [997adbe](https://github.com/rangeengine/Range-Engine/commit/997adbe))
-- Fix missing keys with certain keyboard layouts (see [7016501](https://github.com/rangeengine/Range-Engine/commit/7016501))
+- Fix panel-type re-registration with parents (see [29d0cfe](https://github.com/rangeengine/Range-Engine/commit/29d0cfe))
+- Fix lod object generate (see [3ba6993](https://github.com/rangeengine/Range-Engine/commit/3ba6993))
+- Fix Range Player build (see [7dce332](https://github.com/rangeengine/Range-Engine/commit/7dce332))
+- Fix World MipMapping (see [fcbb86f](https://github.com/rangeengine/Range-Engine/commit/fcbb86f))
