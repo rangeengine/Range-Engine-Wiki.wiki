@@ -47,6 +47,22 @@ Now there is an option to remove the use of the exit key, check this option when
 
 Preview Note: It is planned that this function go to range armor too.
 
+## Sound Updates
+
+Now Range Engine has a new version of the audio system, the entire system has been updated, delivering performance improvements and new possibilities that will be exposed in the API soon.
+
+### Game Engine Speaker
+
+Added full support for game mode speaker objects, we recommend using them to add in-game sounds.
+
+![Screenshot_22](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/56cdcb4a-575f-441f-aea5-e64d80b95167)
+
+The speaker also received new options to control the sounds.
+
+![Screenshot_23](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/40afba06-9904-47e4-98cd-14967aa835a8)
+
+Preview Notes: There are still pending improvements/additions to the audio system.
+
 ## Awake Function to Python Components
 
 This new function is useful for registering variables that you want to make sure they are available in start() and update().
