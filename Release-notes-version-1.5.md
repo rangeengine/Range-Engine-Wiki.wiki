@@ -54,6 +54,12 @@ A good way to use it is to use the addScene() function, the newly added scene ca
 
 <img src="https://cdn.discordapp.com/attachments/1000581051191668787/1149039516364066857/image.png" width=50% height=50%>
 
+## Planar Manipulators
+
+new manipulators, making it easier to move and scale in other directions
+
+![NewManipulators](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/4e8e6750-83d7-470c-ad62-39e974b36736)
+
 ## Foliage Shader
 
 Now the engine has a foliage shader! The advantages of using it is that the foliage shader is via the GPU, delivering the maximum possible performance. in addition to being quick and easy to configure in any object.
@@ -75,7 +81,6 @@ Viewport now supports real-time viewing of nodes.
 It helps to improve development time, see changes without having to start the game.
 
 ![Screenshot_20](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/4c75615f-b993-4539-ab85-097fa1ba7c4b)
-
 
 ## Shaders changes
 - Use Roughness on more Specular shaders (see [6a37a8b](https://github.com/rangeengine/Range-Engine/commit/6a37a8b))
