@@ -68,7 +68,14 @@ Preview Note: Foliage Shader still has plans to be improved.
 
 ## Realtime Viewport Nodes
 
+Viewport now supports real-time viewing of nodes.
+
 ![Viewport Nodes](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/5a55e0b8-a0d5-4bea-bc1c-0f7e3ca10ca4)
+
+It helps to improve development time, see changes without having to start the game.
+
+![Screenshot_20](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/4c75615f-b993-4539-ab85-097fa1ba7c4b)
+
 
 ## Shaders changes
 - Use Roughness on more Specular shaders (see [6a37a8b](https://github.com/rangeengine/Range-Engine/commit/6a37a8b))
