@@ -99,6 +99,12 @@ It helps to improve development time, see changes without having to start the ga
 ![Screenshot_20](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/4c75615f-b993-4539-ab85-097fa1ba7c4b)
 
 ## Shaders changes
+- GLSL cleanup (see [bbfed04](https://github.com/rangeengine/Range-Engine/commit/bbfed04))
+- Independent Environment Lighting (see [176b58f](https://github.com/rangeengine/Range-Engine/commit/176b58f))
+- Ward Specular Anisotropy (see [1e99292](https://github.com/rangeengine/Range-Engine/commit/1e99292))
+- Refactor Blinn Specular Code (see [09f758e](https://github.com/rangeengine/Range-Engine/commit/09f758e))
+- Texture influence options (see [188bd1f](https://github.com/rangeengine/Range-Engine/commit/188bd1f))
+
 - Use Roughness on more Specular shaders (see [6a37a8b](https://github.com/rangeengine/Range-Engine/commit/6a37a8b))
 - Restore Ambient equation to original (see [2f1801d](https://github.com/rangeengine/Range-Engine/commit/2f1801d))
 - Refraction and IBL code refactoring (see [1973c73](https://github.com/rangeengine/Range-Engine/commit/1973c73))
@@ -108,6 +114,19 @@ It helps to improve development time, see changes without having to start the ga
 - Minnaert with more controls (see [6e28e67](https://github.com/rangeengine/Range-Engine/commit/6e28e67))
 
 ## Misc changes
+- Update Eigen3 to 3.4.0 from BF now (see [00d2ca3](https://github.com/rangeengine/Range-Engine/commit/00d2ca3))
+- Speaker: Make distance_reference update the viewport (see [1c81f0f](https://github.com/rangeengine/Range-Engine/commit/1c81f0f))
+- Fix cannot open rasec files again (see [e5f1347](https://github.com/rangeengine/Range-Engine/commit/e5f1347))
+- Fix object mirror crash (see [2c06b51](https://github.com/rangeengine/Range-Engine/commit/2c06b51))
+- Fix FrameTime manager and more (see [88217d0](https://github.com/rangeengine/Range-Engine/commit/88217d0))
+- Fix panel-type re-registration with parents (see [29d0cfe](https://github.com/rangeengine/Range-Engine/commit/29d0cfe))
+- Change wireframe width (see [13f5fad](https://github.com/rangeengine/Range-Engine/commit/13f5fad))
+- Remove old BGE Profiler (see [fa51133](https://github.com/rangeengine/Range-Engine/commit/fa51133))
+- Update C++11 Standard to C++17 (see [b4cfe11](https://github.com/rangeengine/Range-Engine/commit/b4cfe11) and [98e1002](https://github.com/rangeengine/Range-Engine/commit/98e1002))
+- Remove BLENDER_SORTED_LIBS (see [a3d9f8b](https://github.com/rangeengine/Range-Engine/commit/a3d9f8b),
+[b0a729d](https://github.com/rangeengine/Range-Engine/commit/b0a729d) and
+[5e476eb](https://github.com/rangeengine/Range-Engine/commit/5e476eb))
+
 - Fix Scrollbar size on text editor (see [456eb0d](https://github.com/rangeengine/Range-Engine/commit/456eb0d))
 - Change grid width (see [a739c9f](https://github.com/rangeengine/Range-Engine/commit/a739c9f))
 - View3DIcons: Improve icon rotation calculation (see [94f88b5](https://github.com/rangeengine/Range-Engine/commit/94f88b5))
