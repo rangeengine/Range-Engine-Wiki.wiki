@@ -98,13 +98,35 @@ It helps to improve development time, see changes without having to start the ga
 
 ![Screenshot_20](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/4c75615f-b993-4539-ab85-097fa1ba7c4b)
 
+***
+
+## Blender renamed to RangeEngine
+
+The name **blender** and **blenderplayer** were renamed internally, now called **RangeEngine** and **RangeRuntime**.
+
+![BtoRange](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/4274788f-ea35-48f1-8702-52a8f4837a06)
+
+## New import range
+
+**import bge** has been deprecated, this helps to change the engine identity and in some cases the licensing of the scripts
+
+To update your scripts, the change is very simple, rename bge to range.
+from bge import * -> from range import *
+If you use **import bge** you can use the replace tool in the range text-editor or use the refactor in your external editor.
+
+![importRange](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/bc493fdc-4b91-4050-854a-82f452892943)
+
+## Debug Mode code redesign and more
+
+![DebugMode2](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/7e0febc1-213a-4118-b287-c2b31344a689)
+
 ## Shaders changes
 - GLSL cleanup (see [bbfed04](https://github.com/rangeengine/Range-Engine/commit/bbfed04))
 - Independent Environment Lighting (see [176b58f](https://github.com/rangeengine/Range-Engine/commit/176b58f))
 - Ward Specular Anisotropy (see [1e99292](https://github.com/rangeengine/Range-Engine/commit/1e99292))
 - Refactor Blinn Specular Code (see [09f758e](https://github.com/rangeengine/Range-Engine/commit/09f758e))
 - Texture influence options (see [188bd1f](https://github.com/rangeengine/Range-Engine/commit/188bd1f))
-
+***
 - Use Roughness on more Specular shaders (see [6a37a8b](https://github.com/rangeengine/Range-Engine/commit/6a37a8b))
 - Restore Ambient equation to original (see [2f1801d](https://github.com/rangeengine/Range-Engine/commit/2f1801d))
 - Refraction and IBL code refactoring (see [1973c73](https://github.com/rangeengine/Range-Engine/commit/1973c73))
@@ -114,6 +136,7 @@ It helps to improve development time, see changes without having to start the ga
 - Minnaert with more controls (see [6e28e67](https://github.com/rangeengine/Range-Engine/commit/6e28e67))
 
 ## Misc changes
+
 - Update Eigen3 to 3.4.0 from BF now (see [00d2ca3](https://github.com/rangeengine/Range-Engine/commit/00d2ca3))
 - Speaker: Make distance_reference update the viewport (see [1c81f0f](https://github.com/rangeengine/Range-Engine/commit/1c81f0f))
 - Fix cannot open rasec files again (see [e5f1347](https://github.com/rangeengine/Range-Engine/commit/e5f1347))
@@ -126,7 +149,7 @@ It helps to improve development time, see changes without having to start the ga
 - Remove BLENDER_SORTED_LIBS (see [a3d9f8b](https://github.com/rangeengine/Range-Engine/commit/a3d9f8b),
 [b0a729d](https://github.com/rangeengine/Range-Engine/commit/b0a729d) and
 [5e476eb](https://github.com/rangeengine/Range-Engine/commit/5e476eb))
-
+***
 - Fix Scrollbar size on text editor (see [456eb0d](https://github.com/rangeengine/Range-Engine/commit/456eb0d))
 - Change grid width (see [a739c9f](https://github.com/rangeengine/Range-Engine/commit/a739c9f))
 - View3DIcons: Improve icon rotation calculation (see [94f88b5](https://github.com/rangeengine/Range-Engine/commit/94f88b5))
@@ -140,8 +163,10 @@ It helps to improve development time, see changes without having to start the ga
 - Add multi-dimensional array conversion utility functions (see [2bf208d](https://github.com/rangeengine/Range-Engine/commit/2bf208d))
 - Text Editor: add missing highlighted "case" statement (see [e2868a5](https://github.com/rangeengine/Range-Engine/commit/e2868a5))
 
+
 ## Bug Fixes
 - Fix panel-type re-registration with parents (see [29d0cfe](https://github.com/rangeengine/Range-Engine/commit/29d0cfe))
 - Fix lod object generate (see [3ba6993](https://github.com/rangeengine/Range-Engine/commit/3ba6993))
 - Fix Range Player build (see [7dce332](https://github.com/rangeengine/Range-Engine/commit/7dce332))
 - Fix World MipMapping (see [fcbb86f](https://github.com/rangeengine/Range-Engine/commit/fcbb86f))
+***
