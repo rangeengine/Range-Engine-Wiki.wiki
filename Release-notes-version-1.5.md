@@ -137,11 +137,24 @@ The speakers still continue to receive internal updates and in the future they w
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/130d2669-8550-4b76-9b85-df581a18fd50" width=50% height=50%>
 
+## Lamp Textures
+
+Added support for textures in point lamp and sun.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/1cb57619-2aa2-4a01-87d7-1380aabf92a7" width=50% height=50%>
+
+## Area Lamp Roughness
+
+Added support for roughness in area lamp.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/d9d8f12d-61b7-463d-8a93-03cdf7c7d8d4" width=50% height=50%>
+
+
 
 ## Shaders changes
 - GLSL cleanup (see [bbfed04](https://github.com/rangeengine/Range-Engine/commit/bbfed04))
 - Independent Environment Lighting (see [176b58f](https://github.com/rangeengine/Range-Engine/commit/176b58f))
-- Ward Specular Anisotropy (see [1e99292](https://github.com/rangeengine/Range-Eng ine/commit/1e99292))
+- Ward Specular Anisotropy (see [1e99292](https://github.com/rangeengine/Range-Engine/commit/1e99292))
 - Refactor Blinn Specular Code (see [09f758e](https://github.com/rangeengine/Range-Engine/commit/09f758e))
 - Texture influence options (see [188bd1f](https://github.com/rangeengine/Range-Engine/commit/188bd1f))
 ***
@@ -157,10 +170,6 @@ The speakers still continue to receive internal updates and in the future they w
 
 - Update Eigen3 to 3.4.0 from BF now (see [00d2ca3](https://github.com/rangeengine/Range-Engine/commit/00d2ca3))
 - Speaker: Make distance_reference update the viewport (see [1c81f0f](https://github.com/rangeengine/Range-Engine/commit/1c81f0f))
-- Fix cannot open rasec files again (see [e5f1347](https://github.com/rangeengine/Range-Engine/commit/e5f1347))
-- Fix object mirror crash (see [2c06b51](https://github.com/rangeengine/Range-Engine/commit/2c06b51))
-- Fix FrameTime manager and more (see [88217d0](https://github.com/rangeengine/Range-Engine/commit/88217d0))
-- Fix panel-type re-registration with parents (see [29d0cfe](https://github.com/rangeengine/Range-Engine/commit/29d0cfe))
 - Change wireframe width (see [13f5fad](https://github.com/rangeengine/Range-Engine/commit/13f5fad))
 - Remove old BGE Profiler (see [fa51133](https://github.com/rangeengine/Range-Engine/commit/fa51133))
 - Update C++11 Standard to C++17 (see [b4cfe11](https://github.com/rangeengine/Range-Engine/commit/b4cfe11) and [98e1002](https://github.com/rangeengine/Range-Engine/commit/98e1002))
@@ -168,23 +177,27 @@ The speakers still continue to receive internal updates and in the future they w
 [b0a729d](https://github.com/rangeengine/Range-Engine/commit/b0a729d) and
 [5e476eb](https://github.com/rangeengine/Range-Engine/commit/5e476eb))
 ***
-- Fix Scrollbar size on text editor (see [456eb0d](https://github.com/rangeengine/Range-Engine/commit/456eb0d))
 - Change grid width (see [a739c9f](https://github.com/rangeengine/Range-Engine/commit/a739c9f))
 - View3DIcons: Improve icon rotation calculation (see [94f88b5](https://github.com/rangeengine/Range-Engine/commit/94f88b5))
 - View3DIcons: Fixes, Improved loading and new script icon (see [fe189a3](https://github.com/rangeengine/Range-Engine/commit/fe189a3))
 - Update Libs and Dynamic Runtime (see [3af426f](https://github.com/rangeengine/Range-Engine/commit/3af426f))
-- Fix Remove function redundant prefix (see [6e4fac1](https://github.com/rangeengine/Range-Engine/commit/6e4fac1))
-- Fix Missing header for size_t (see [96ab93e](https://github.com/rangeengine/Range-Engine/commit/96ab93e))
 - Add OPUS support (see [4a51902](https://github.com/rangeengine/Range-Engine/commit/4a51902))
 - UI: Improve view3D header and popover fixes (see [6fc5d36](https://github.com/rangeengine/Range-Engine/commit/6fc5d36))
 - UI: move object selector into 3D view (see [9d2062e](https://github.com/rangeengine/Range-Engine/commit/9d2062e))
 - Add multi-dimensional array conversion utility functions (see [2bf208d](https://github.com/rangeengine/Range-Engine/commit/2bf208d))
 - Text Editor: add missing highlighted "case" statement (see [e2868a5](https://github.com/rangeengine/Range-Engine/commit/e2868a5))
 
-
 ## Bug Fixes
+- Fix cannot open rasec files again (see [e5f1347](https://github.com/rangeengine/Range-Engine/commit/e5f1347))
+- Fix object mirror crash (see [2c06b51](https://github.com/rangeengine/Range-Engine/commit/2c06b51))
+- Fix FrameTime manager and more (see [88217d0](https://github.com/rangeengine/Range-Engine/commit/88217d0))
+- Fix panel-type re-registration with parents (see [29d0cfe](https://github.com/rangeengine/Range-Engine/commit/29d0cfe))
+***
 - Fix panel-type re-registration with parents (see [29d0cfe](https://github.com/rangeengine/Range-Engine/commit/29d0cfe))
 - Fix lod object generate (see [3ba6993](https://github.com/rangeengine/Range-Engine/commit/3ba6993))
 - Fix Range Player build (see [7dce332](https://github.com/rangeengine/Range-Engine/commit/7dce332))
 - Fix World MipMapping (see [fcbb86f](https://github.com/rangeengine/Range-Engine/commit/fcbb86f))
+- Fix Remove function redundant prefix (see [6e4fac1](https://github.com/rangeengine/Range-Engine/commit/6e4fac1))
+- Fix Missing header for size_t (see [96ab93e](https://github.com/rangeengine/Range-Engine/commit/96ab93e))
+- Fix Scrollbar size on text editor (see [456eb0d](https://github.com/rangeengine/Range-Engine/commit/456eb0d))
 ***
