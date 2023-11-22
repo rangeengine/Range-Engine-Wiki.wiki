@@ -1,4 +1,4 @@
-# Release notes version 1.5 [Preview]
+# Release notes version 1.5
 
 [[https://cdn.discordapp.com/attachments/1000581051191668787/1148985412090605628/RanGE_1.5_.png]]
 
@@ -118,12 +118,30 @@ If you use **import bge** you can use the replace tool in the range text-editor 
 
 ## Debug Mode code redesign and more
 
+The debug mode has been redesigned to improve performance, user handling and future updates of the tool.
+New functions have been added/modified:
+
+* F1 -> Mouse Control.
+* F2 -> Hide/Unhide Debug Mode.
+
+In addition, the old profile was completely removed from the engine and rewritten for debug mode, with better performance and new options such as editing properties in real time.
+
 ![DebugMode2](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/7e0febc1-213a-4118-b287-c2b31344a689)
+
+A new profile option has been added to help find objects that are costly to game performance in more detail.
+![AdvProf](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/10b27688-0420-40e5-8bf9-ad17f26766ad)
+
+## Speakers updates
+
+The speakers still continue to receive internal updates and in the future they will support new features. a new visual callback has been added to it, to see the normal distance for the sound.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/130d2669-8550-4b76-9b85-df581a18fd50" width=50% height=50%>
+
 
 ## Shaders changes
 - GLSL cleanup (see [bbfed04](https://github.com/rangeengine/Range-Engine/commit/bbfed04))
 - Independent Environment Lighting (see [176b58f](https://github.com/rangeengine/Range-Engine/commit/176b58f))
-- Ward Specular Anisotropy (see [1e99292](https://github.com/rangeengine/Range-Engine/commit/1e99292))
+- Ward Specular Anisotropy (see [1e99292](https://github.com/rangeengine/Range-Eng ine/commit/1e99292))
 - Refactor Blinn Specular Code (see [09f758e](https://github.com/rangeengine/Range-Engine/commit/09f758e))
 - Texture influence options (see [188bd1f](https://github.com/rangeengine/Range-Engine/commit/188bd1f))
 ***
