@@ -149,6 +149,14 @@ Added support for roughness in area lamp.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/d9d8f12d-61b7-463d-8a93-03cdf7c7d8d4" width=50% height=50%>
 
+## Support for ORM textures
+
+ORM textures consume less memory and are faster compared to traditional approaches.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/b2c62ddb-321c-4bee-8106-bb63044a8bf1" width=50% height=50%>
+
+This texture is composed of the use of 3 different types of maps in just one image:
+
 
 
 ## Shaders changes
