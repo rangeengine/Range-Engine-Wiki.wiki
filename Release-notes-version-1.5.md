@@ -151,13 +151,17 @@ Added support for roughness in area lamp.
 
 ## Support for ORM textures
 
-ORM textures consume less memory and are faster compared to traditional approaches.
+In a PNG image, for example, we can have 4 types of channels (Red, Green, Blue and Alpha) and with this we can take advantage of these channels to pass simple mappings.
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/b2c62ddb-321c-4bee-8106-bb63044a8bf1" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/b91abbc4-0074-416d-8299-e161194136d5" width=50% height=50%>
 
 This texture is composed of the use of 3 different types of maps in just one image:
 
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/8c5dc75b-650c-4772-9b54-20456844fce3" width=50% height=50%>
 
+ORM textures consume less memory and are faster compared to traditional approaches.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/b2c62ddb-321c-4bee-8106-bb63044a8bf1" width=50% height=50%>
 
 ## Shaders changes
 - GLSL cleanup (see [bbfed04](https://github.com/rangeengine/Range-Engine/commit/bbfed04))
