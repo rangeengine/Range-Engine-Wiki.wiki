@@ -159,6 +159,16 @@ This texture is composed of the use of 3 different types of maps in just one ima
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/8c5dc75b-650c-4772-9b54-20456844fce3" width=50% height=50%>
 
+The combination of these 3 images in each texture channel forms an ORM Texture.
+
+![Screenshot_13](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/964f66a3-4e0d-457d-91a8-44fdc4efd15a)
+
+To configure ORM in your material, follow the steps:
+
+![GIF 25-11-2023 02-28-00](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/53fe3b30-b239-4adb-a29c-e6f8430eb78b)
+
+[Download Here](https://drive.google.com/file/d/1Cvhu6DE9wPg9oerWAb9GWqIG-JdLVNRC/view?usp=sharing) an example file.
+
 ORM textures consume less memory and are faster compared to traditional approaches.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/b2c62ddb-321c-4bee-8106-bb63044a8bf1" width=50% height=50%>
