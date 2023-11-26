@@ -1,6 +1,6 @@
 # Release notes version 1.5
 
-[[https://cdn.discordapp.com/attachments/1000581051191668787/1148985412090605628/RanGE_1.5_.png]]
+![Release_Banner](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/e6484faa-1164-4ba0-8f47-f06aa59f5c54)
 
 # Changes in Range Game Engine 1.5
 
