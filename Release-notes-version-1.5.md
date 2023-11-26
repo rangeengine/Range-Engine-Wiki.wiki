@@ -1,5 +1,3 @@
-# Release notes version 1.5
-
 ![Release_Banner](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/e6484faa-1164-4ba0-8f47-f06aa59f5c54)
 
 # Changes in Range Game Engine 1.5
