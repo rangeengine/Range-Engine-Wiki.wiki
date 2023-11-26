@@ -109,7 +109,7 @@ The name **blender** and **blenderplayer** were renamed internally, now called *
 **import bge** has been deprecated, this helps to change the engine identity and in some cases the licensing of the scripts
 
 To update your scripts, the change is very simple, rename bge to range.
-from bge import * -> from range import *
+from bge import * -> from Range import *
 If you use **import bge** you can use the replace tool in the range text-editor or use the refactor in your external editor.
 
 ![importRange](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/bc493fdc-4b91-4050-854a-82f452892943)
