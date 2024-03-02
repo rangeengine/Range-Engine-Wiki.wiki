@@ -1,3 +1,5 @@
-Range Game Engine Wiki!
+Range Game Engine Wiki.
 
-[Release Notes](https://github.com/EndSSgamesStudio/Range-Engine-Wiki/wiki/Release-notes)
+[Range Engine Release Notes](https://github.com/EndSSgamesStudio/Range-Engine-Wiki/wiki/Release-notes)
+
+[Legacy Range Engine Release Notes](https://github.com/EndSSgamesStudio/Range-Engine-Wiki/wiki/Release-notes)
