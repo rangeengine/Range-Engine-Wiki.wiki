@@ -6,31 +6,34 @@
 ## Ordering of animation events
 Now it is possible to organize animation events, remember that the animation events sensor is dependent on the event index.
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/OrderingAnimationEvents.gif" width=20% height=20%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/OrderingAnimationEvents.gif" width=25% height=25%>
 
 ## New shadow filters
 Two new filters for shadows:
-Factor Clipping - clips the shadow factor to produce a sharp shadow.
-Bayer Dither - apply a bayer pattern to the shadow factor.
+
+- Factor Clipping - clips the shadow factor to produce a sharp shadow.
+- Bayer Dither - apply a bayer pattern to the shadow factor.
+
 Those filters don't take extra samples, they only add a style.
 
-The "Alpha Anti-Aliasing" blend mode now works even without
-MSAA samples by applying dither to the alpha factor in shader stage.
-
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/ShadowFilters.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/ShadowFilters.gif" width=70% height=70%>
 
 ## Joystick input events
 A much requested feature
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/JoystickInputEvents.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/JoystickInputEvents.gif" width=70% height=70%>
 
-## Parent Recusive
+Download Example: [JoystickInputEvents.range](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/examples/JoystickInputEvents.range)
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/parentRecursive.gif" width=50% height=50%>
+## Parent Recursive
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/parentRecursive.gif" width=70% height=70%>
+
+Download Example: [ParentRecursive.range](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/examples/ParentRecursive.range)
 
 ## Interface icon color support
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/InterfaceIconColor.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/InterfaceIconColor.gif" width=70% height=70%>
 
 
 
