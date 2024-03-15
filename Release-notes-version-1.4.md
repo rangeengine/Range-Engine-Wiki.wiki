@@ -1,4 +1,4 @@
-[[https://cdn.discordapp.com/attachments/745764475080147044/1124291506556117034/image.png|alt=]]
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/range14splash.png?raw=true)
 
 # Changes in Range Game Engine 1.4
 
@@ -6,26 +6,26 @@
 
 It is able to generate correct shadows on both sides of the object.
 
-![CastTwoSided](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/ce0acb09-ae8c-495c-8b4d-2dbc53a14af7)
+![CastTwoSided](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/twosidedshadows.gif?raw=true)
 
 This technique is especially useful for vegetation, ensuring that shadows are consistent and realistic in all situations. This contributes to the immersion and overall visual quality of the game.
 
 ## Matching feature highlighted
 
-![MatchStatement_range_example](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/de2c1a6d-3715-472a-b12e-43d13c5770d8)
+![MatchStatement_range_example](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/matchingfeature.gif?raw=true)
 
 Currently, while there are still no specific updates focusing on the engine internal text editor, we continue to perform necessary maintenance. With the new features of Python, such as the match statement, keywords related to this feature are now highlighted in the editor, such as "match" and "case".
 
 ## Windows: Dark Mode Title Bar
 
-![TitleBarColor](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/9f6fcb45-6603-4486-9185-8cd002c02441)
+![TitleBarColor](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/darkmode.gif?raw=true)
 
 In Windows systems now has support for dark mode in window.
 
 ## Shading/PBR Updates
 New graphical improvements that improve the quality of games made on Range Engine!
 
-![12to14_Comparison](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/9dad5fc7-347d-4854-bd9a-f9794c359ceb)
+![12to14_Comparison](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/pbrshadingupdates.gif?raw=true)
 
 * Added support for 'Tangent Shading' option to make anisotropy possible.
 * Wardison shader model uses roughness value.
@@ -42,68 +42,68 @@ New graphical improvements that improve the quality of games made on Range Engin
 ### PBR (Physically Based Rendering)
 Range Engine 1.4 brings new PBR shading to improve texture quality The goal is to produce realistic images that are consistent with the laws of physics, including the behavior of light on different surfaces and lighting conditions.
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/01aa0ff8-86b2-4d7a-9f0e-44e3668bcfe9)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/pbr.png?raw=true)
 
 
 ## Alpha Multiply
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/f9a10e32-0ab6-4812-a77f-faf6704a6d4a)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/alphamultiply.png?raw=true)
 
 Alpha multiply create a smooth blend between two objects using their transparency (alpha) values unlike "Add" which adds the color values of the two objects, resulting in a brighter image.
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/84777e11-8548-407a-aa01-5be4c03e4fd0)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/alphamultiplyoption.png?raw=true)
 
 It can be useful in cases like special effects, adding is sometimes a rough blending method and may not give the desired result...
 
 ## Animation Events
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/e431236e-7f14-4133-a4df-c3260b61cda9)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/animationevents.png?raw=true)
 
 One of the great features of this new version is animation events, it is a fundamental feature to create animations with complex effects and behaviors.
 
 Also available on logic bricks!
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/6ee15596-ea5b-4e6b-bf2d-968292a3468e)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/animationeventslogicbrick.png?raw=true)
 
 ## New ChangeColor Actuator
 Able to change the object color of the object, useful for making effects.
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/2e06733a-437a-4fdd-9c40-a8c07f73f441)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/changecolorlogicbrick.png?raw=true)
 
 ## New Debug Mode
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/f1be0c53-863f-4e21-9f75-5117343b9f40)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/debugmode.png?raw=true)
 
 With the new **debug mode** it is possible to debug your game more easily in real time, there are several interesting features and functionalities in it! Debug Mode continued to receive improvements over time.
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/79c07f9c-4fb2-4074-b31f-da4d47dc1a0d)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/debugmoderealtimeobjecttransform.png?raw=true)
 
 ## Animation Culling
 Community request, Animation Culling offers the option to disable/enable the culling exercised on the armor, sometimes you will have problems with this if you want to make cutscenes in real time for example.
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/b7fa8144-2684-4132-9e2e-c299d2d8783c)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/animationculling.png?raw=true)
 
 ## SSS (Subsurface Scattering) ReWorked
 
 Brings improvements in simulation accuracy, allowing you to obtain more realistic and attractive results. SSS ReWorked offers faster and more accurate subsurface rendering, which means your translucent materials will look more natural and smooth.
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/e87506b3-6cb4-4561-b374-96ca8d27b0b4)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/subsurfacescattering.png?raw=true)
 
 ## Physics LOD Update
 
 The Physics LOD Update option causes the level of detail (LOD) of objects in the scene to update not only the mesh, but also the physical mesh. Use when needed as it has a high performance impact.
 
-![PhysicsLOD](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/6a3f427b-a0a2-41f8-bbeb-4e06229860f8)
+![PhysicsLOD](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/physicslod.gif?raw=true)
 
 ## Viewport Icons Support
 
 One of the cool things that changes the face of the gameengine in the preview is the support for icons in the viewport!
 
-![view3d](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/2ae8bc61-ce81-4179-ae89-98874a3a97da)
+![view3d](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/viewporticons.gif?raw=true)
 
 **Can be customized by the user**, the images are in **2.79 > datafiles > view3d_icons**.
 
-![image_copiar](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/5041b343-524b-4b34-a238-e0e3085301d9)
+![image_copiar](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/viewporticonsfull.png?raw=true)
 
 ## Interface Changes
 
@@ -111,35 +111,35 @@ One of the cool things that changes the face of the gameengine in the preview is
 
 Thanks to the [LATE](https://codeberg.org/Flicker_i386/Legacy_Animation_Tool_Extended/commits/branch/LATE_0.1.X?page=5) project we managed to speed up the interface development process.
 
-![UserSettings_Range](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/a048eda3-65c4-4290-b56c-87cf648beeec)
+![UserSettings_Range](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/interfaceupdates.gif?raw=true)
 
 various other interface changes, as well as the initial decorator implementation
 
-![GIF 03-05-2023 23-01-33](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/69a4a502-ec3c-4847-b61f-8d3ade8fb95c)
+![GIF 03-05-2023 23-01-33](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/propertiesinterfaceupdates.gif?raw=true)
 
 ## Range Protected File
 Range Engine now has a new layer of protection for files called ".rasec". This is a Range Engine exclusive file extension that offers an additional layer of security for you games, use in conjunction with Range Armor which already has support for this file type!
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/01da0bff-537f-46e2-84c5-853751c5a468)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/rangeprotectedfile.png?raw=true)
 
 ## New big update on Range Armor
 **Range Armor** has been improved with new changes across the board, it should now work in conjunction with range engine rasec files. Now exported games in the new version can offer a great improvement in the speed of initializing the games, better security and in addition to fix several bugs in the files.
 
-![image](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/3b2d46c9-a83d-46db-ba50-ca8f5e2f9976)
+![image](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/rangearmor.png?raw=true)
 
 # First Official Tools
 
 ## RanGE: Object Pencil
 with the object pencil it is even easier to add various objects on the terrain.
 
-![ObjectPencil](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/f1c13921-f904-4e49-8056-208c2b22b7bc)
+![ObjectPencil](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/objectpencil.gif?raw=true)
 
 Just select the object, then click on **PickObjects**, select the terrain and click on **DrawClones**, start adding!
 
 ## RanGE: Components Label
 Components Label brings the facility to register/create components. no longer need to suffer to add a component to the object.
 
-![Add](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/fddb0721-f1b6-47da-92a6-b6dc58b1521c)
+![Add](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/componentslabel.gif?raw=true)
 
 Add your scripts in the folder called "scripts", you can also create subfolders to organize your project.
 
@@ -151,7 +151,7 @@ functionality requested by the Chaosfuchs supporter, This returns the graphics c
 **- added Copy Components To Selected**
 Feature requested since legacy version, but never added...
 
-![Screenshot_5](https://github.com/rangeengine/Range-Engine-Wiki/assets/35436445/8152f1ee-ce8e-4e36-ba72-acb1085b2827)
+![Screenshot_5](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.4/copycomponentstoselected.png?raw=true)
 
 **- Remove SlowParent from editor**
 This is something that haunts many Devs, SlowParent in the editor. It moves the objects unwanted.
