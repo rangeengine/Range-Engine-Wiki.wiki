@@ -1,4 +1,4 @@
-[[https://github.com/rangeengine/Range-Engine-Wiki/raw/main/releasenotes/1.0/range10splash.webp|alt=]]
+[[https://github.com/rangeengine/Range-Engine-Wiki/raw/main/releasenotes/1.0/range10splash.webp]]
 
 # Changes in first release 1.0
 Version based on upbge 0.2.5b
