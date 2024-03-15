@@ -6,7 +6,7 @@ Version based on upbge 0.2.5b
 ## Area lamps
 Now the area lamp works! make your game more beautiful with it.
 
-![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/arealight.webp)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/arealight.png)
 
 ## LayerWeight
 Now you can control the layer weight of each layer, allowing for more complex animations.
@@ -17,7 +17,7 @@ KX_GameObject.setActionLayerWeight(layer, weight)
 ![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/layerWheight.gif)
 
 ## Text Resolution
-![Text Resolution](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/TextReso.gif)
+![Text Resolution](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/textres.gif)
 
 No need to change text resolution by script anymore, for example:
 ```python
@@ -76,7 +76,7 @@ then, if you want to use more than one header in the component, **add +1 to the 
 
 You can put a custom icon in the Header, just add **/iconName** in **key**, ex: ("C_Header 0/IconName", "Value").
 
-![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/Header2.webp)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/compheader.png)
 
 ### Component Example
 ```python
@@ -115,12 +115,12 @@ class Component(types.KX_PythonComponent):
 You can arrange the order of components in the object, created by @Mysticfall and ported to RanGE.
 
 ## Repeat For in delay sensor
-![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/repeatFor.webp)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/repeatfor.PNG)
 
 Number of times the sensor will repeat before stopping.
 
 ## Smooth movement for Character Physics
-![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/SmoothMov.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/smoothmov.gif)
 
 smooth movement implemented in CharacterPhysics.
 
@@ -156,7 +156,7 @@ Now obstacle Simulation size influences with object Scaling, great for objects i
 ## New Mouse events
 More mouse inputs
 
-![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/newMouseEvnt.webp)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/mousevents.png)
 
 ### To get in python scripts
 
@@ -171,7 +171,7 @@ More mouse inputs
 ![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/Friction.gif)
 
 ## New Game Profiler Visual
-![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/RangeProfile.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/profiler.gif)
 
 now with a new look for better viewing.
 
