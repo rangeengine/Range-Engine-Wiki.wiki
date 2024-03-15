@@ -6,7 +6,7 @@
 ## Ordering of animation events
 Now it is possible to organize animation events, remember that the animation events sensor is dependent on the event index.
 
-Image Here
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/OrderingAnimationEvents.gif" width=20% height=20%>
 
 ## New shadow filters
 Two new filters for shadows:
@@ -17,20 +17,20 @@ Those filters don't take extra samples, they only add a style.
 The "Alpha Anti-Aliasing" blend mode now works even without
 MSAA samples by applying dither to the alpha factor in shader stage.
 
-Image Here
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/ShadowFilters.gif" width=50% height=50%>
 
 ## Joystick input events
 A much requested feature
 
-Image Here
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/JoystickInputEvents.gif" width=50% height=50%>
 
 ## Parent Recusive
 
-Image Here
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/parentRecursive.gif" width=50% height=50%>
 
 ## Interface icon color support
 
-Image Here
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/InterfaceIconColor.gif" width=50% height=50%>
 
 
 
