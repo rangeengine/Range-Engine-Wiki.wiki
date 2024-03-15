@@ -1,4 +1,4 @@
-[[https://cdn.discordapp.com/attachments/1000581051191668787/1041097568085622794/RangeEngine12a.png|alt=]]
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.2a/RangeEngine12a.webp)
 
 # Changes in Range Game Engine 1.2a
 `Dedicated version to fix 1.2 issues.`
