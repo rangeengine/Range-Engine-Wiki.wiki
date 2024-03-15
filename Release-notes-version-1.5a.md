@@ -1,0 +1,61 @@
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/RangeEngine1.5a.png)
+
+# Changes in Range Game Engine 1.5a
+`Dedicated version to improve and fix some 1.5 issues.`
+
+## Ordering of animation events
+Now it is possible to organize animation events, remember that the animation events sensor is dependent on the event index.
+
+Image Here
+
+## New shadow filters
+Two new filters for shadows:
+Factor Clipping - clips the shadow factor to produce a sharp shadow.
+Bayer Dither - apply a bayer pattern to the shadow factor.
+Those filters don't take extra samples, they only add a style.
+
+The "Alpha Anti-Aliasing" blend mode now works even without
+MSAA samples by applying dither to the alpha factor in shader stage.
+
+Image Here
+
+## Joystick input events
+A much requested feature
+
+Image Here
+
+## Parent Recusive
+
+Image Here
+
+## Interface icon color support
+
+Image Here
+
+
+
+## Shaders changes
+- Slightly better FXAA (see [dc951c1](https://github.com/rangeengine/Range-Engine/commit/dc951c1))
+- Shading: Better Sun Size and Sun Turbidity (see [47fdd29](https://github.com/rangeengine/Range-Engine/commit/47fdd29))
+- Texturing: Sky coordinates, Groud turbidity (see [55b622d](https://github.com/rangeengine/Range-Engine/commit/55b622d))
+
+
+## Misc changes
+- Organize Game Engine shaders (see [55e696c](https://github.com/rangeengine/Range-Engine/commit/55e696c))
+- Debug Mode: Add Resizable Properties (see [fa7f9e1](https://github.com/rangeengine/Range-Engine/commit/fa7f9e1))
+- KX_GameObject Warning (see [20817a7](https://github.com/rangeengine/Range-Engine/commit/20817a7))
+- Cleanup: Move SCA_PythonJoystick to KX (see [20817a7](https://github.com/rangeengine/Range-Engine/commit/20817a7))
+- Cleanup: Move SCA_PythonKeyboard to KX (see [6501a76](https://github.com/rangeengine/Range-Engine/commit/6501a76))
+- Cleanup: Move SCA_PythonMouse to KX (see [72c1b3f](https://github.com/rangeengine/Range-Engine/commit/72c1b3f))
+- Update Game Controller Database (see [5067631](https://github.com/rangeengine/Range-Engine/commit/5067631))
+
+## Bug Fixes
+- Fix rangearmor button (see [40a5e40](https://github.com/rangeengine/Range-Engine/commit/40a5e40))
+- Fix link files (see [3794fea](https://github.com/rangeengine/Range-Engine/commit/3794fea))
+- Fix logic bricks keyconfig (see [d75ed8d](https://github.com/rangeengine/Range-Engine/commit/d75ed8d))
+- Fix area lamp specular texture (see [803b443](https://github.com/rangeengine/Range-Engine/commit/803b443))
+- Fix to improve FXAA performance (see [955bb6a](https://github.com/rangeengine/Range-Engine/commit/955bb6a))
+- Fix crash with libfree (see [0455ff9](https://github.com/rangeengine/Range-Engine/commit/0455ff9))
+- Fix libload with rasec and range files (see [a7635b6](https://github.com/rangeengine/Range-Engine/commit/a7635b6))
+- Fix for TBB Malloc Proxy (see [44df763](https://github.com/rangeengine/Range-Engine/commit/44df763))
+- Fix IK and TransformLocks not showing (see [906356a](https://github.com/rangeengine/Range-Engine/commit/906356a))
