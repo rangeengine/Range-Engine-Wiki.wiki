@@ -1,4 +1,4 @@
-![](releasenotes/1.0/ActivityCull.webp)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/range10splash.webp)
 
 # Changes in first release 1.0
 Version based on upbge 0.2.5b
@@ -6,7 +6,7 @@ Version based on upbge 0.2.5b
 ## Area lamps
 Now the area lamp works! make your game more beautiful with it.
 
-![](https://cdn.discordapp.com/attachments/745764475080147044/1015369453665525830/arealight.png)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/arealight.webp)
 
 ## LayerWeight
 Now you can control the layer weight of each layer, allowing for more complex animations.
@@ -14,10 +14,10 @@ Now you can control the layer weight of each layer, allowing for more complex an
 ```python
 KX_GameObject.setActionLayerWeight(layer, weight)
 ```
-![](releasenotes/1.0/layerWheight.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/layerWheight.gif)
 
 ## Text Resolution
-![Text Resolution](https://cdn.discordapp.com/attachments/603708454158336010/774332213700591637/TextReso.gif)
+![Text Resolution](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/TextReso.gif)
 
 No need to change text resolution by script anymore, for example:
 ```python
@@ -33,7 +33,7 @@ own.resolution = 5
 
 Adding icons to components is very simple, at the beginning of args in components add the key "C_Icons" and the value put the name of the icon you want to insert (like: "C_Icons" : "BLENDER") then use **"+"** to separate one icon from another.
 
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1006589338114601001/Screenshot_3.png)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/Screenshot_3.webp)
 
 ### Example 01
 ```python
@@ -76,7 +76,7 @@ then, if you want to use more than one header in the component, **add +1 to the 
 
 You can put a custom icon in the Header, just add **/iconName** in **key**, ex: ("C_Header 0/IconName", "Value").
 
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1006601551953010779/Header2.png)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/Header2.webp)
 
 ### Component Example
 ```python
@@ -110,21 +110,21 @@ class Component(types.KX_PythonComponent):
 ```
 
 ## Reordering of components
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326140375040/ReoderComp.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/ReoderComp.gif)
 
 You can arrange the order of components in the object, created by @Mysticfall and ported to RanGE.
 
 ## Repeat For in delay sensor
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1005971961278636152/repeatFor.png)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/repeatFor.webp)
 
 Number of times the sensor will repeat before stopping.
 
 ## Smooth movement for Character Physics
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1008189369770844260/SmoothMov.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/SmoothMov.gif)
 
 smooth movement implemented in CharacterPhysics.
 
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1008189370118963331/SmoothMovValue.png)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/SmoothMovValue.webp)
 
 ### Example 01
 ```python
@@ -136,8 +136,8 @@ def start(self, args):
 ## Jump direction for Character Physics
 Good for directing jump movement.
 
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326454943774/JumpDir.png)
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887326777921566/JumpDirGif.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/JumpDirGif.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/JumpDir.webp)
 
 # Example
 ```python
@@ -146,17 +146,17 @@ self.character.jumpDirection = [0, 1, 1]
 ```
 
 ## PhysicsCullingVelocity and NoComponents Culling
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1010030371397718036/ActivityCull.png)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/ActivityCull.webp)
 
 ## worldScalingObject now influence to obstacleSimulation
 Now obstacle Simulation size influences with object Scaling, great for objects instantiated with different sizes.
 
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1010033599988375674/OBsSim.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/OBsSim.gif)
 
 ## New Mouse events
 More mouse inputs
 
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887325750296626/newMouseEvnt.png)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/newMouseEvnt.webp)
 
 ### To get in python scripts
 
@@ -168,10 +168,10 @@ More mouse inputs
 ```
 
 ## Object Physics Friction
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1009887327084093560/Friction.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/Friction.gif)
 
 ## New Game Profiler Visual
-![](https://cdn.discordapp.com/attachments/745764475080147044/1015398499736629248/RangeProfile.gif)
+![](https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/RangeProfile.gif)
 
 now with a new look for better viewing.
 
