@@ -1,4 +1,4 @@
-[[https://cdn.discordapp.com/attachments/745764475080147044/1015391808433430558/Range1.0.png|alt=]]
+[[https://github.com/rangeengine/Range-Engine-Wiki/raw/main/releasenotes/1.0/range10splash.webp|alt=]]
 
 # Changes in first release 1.0
 Version based on upbge 0.2.5b
