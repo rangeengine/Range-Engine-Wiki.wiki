@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/rangeengine/Range-Engine-Wiki/main/releasenotes/1.0/range10splash.webp]]
+![](releasenotes/1.0/ActivityCull.webp)
 
 # Changes in first release 1.0
 Version based on upbge 0.2.5b
@@ -14,7 +14,7 @@ Now you can control the layer weight of each layer, allowing for more complex an
 ```python
 KX_GameObject.setActionLayerWeight(layer, weight)
 ```
-![](https://cdn.discordapp.com/attachments/1000581051191668787/1010351723199606895/layerWheight.gif)
+![](releasenotes/1.0/layerWheight.gif)
 
 ## Text Resolution
 ![Text Resolution](https://cdn.discordapp.com/attachments/603708454158336010/774332213700591637/TextReso.gif)
