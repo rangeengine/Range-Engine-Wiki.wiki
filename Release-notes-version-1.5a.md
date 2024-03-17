@@ -19,7 +19,25 @@ Those filters don't take extra samples, they only add a style.
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/ShadowFilters.gif" width=70% height=70%>
 
 ## Joystick input events
-A much requested feature
+A much requested feature, it adds a new input table for the joysticks.
+this table also inherits multiple SCA_InputEvent and you can use .active, .activated, .released and .inactive calls.
+
+the new key codes are:
+
+* events.JOYSTICKA
+* events.JOYSTICKB
+* events.JOYSTICKX
+* events.JOYSTICKY
+* events.JOYSTICKBACK
+* events.JOYSTICKGUIDE
+* events.JOYSTICKLEFTSTICK
+* events.JOYSTICKRIGHTSTICK
+* events.JOYSTICKRIGHTSHOUDER
+* events.JOYSTICKLEFTSHOUDER
+* events.JOYSTICKDPADUP
+* events.JOYSTICKDPADDOWN
+* events.JOYSTICKDPADLEFT
+* events.JOYSTICKDPADRIGHT
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/JoystickInputEvents.gif" width=70% height=70%>
 
@@ -27,21 +45,22 @@ Download Example: [JoystickInputEvents.range](https://github.com/rangeengine/Ran
 
 ## Parent Recursive
 
+Feature request, parentRecursive provides a list of relationships and the last one in the list will always be the final parent object.
+
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/parentRecursive.gif" width=70% height=70%>
 
 Download Example: [ParentRecursive.range](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/examples/ParentRecursive.range)
 
 ## Interface icon color support
 
+Finally, color support in the interface is complete, as colors can also be customized in user preferences.
+
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/InterfaceIconColor.gif" width=70% height=70%>
-
-
 
 ## Shaders changes
 - Slightly better FXAA (see [dc951c1](https://github.com/rangeengine/Range-Engine/commit/dc951c1))
 - Shading: Better Sun Size and Sun Turbidity (see [47fdd29](https://github.com/rangeengine/Range-Engine/commit/47fdd29))
 - Texturing: Sky coordinates, Groud turbidity (see [55b622d](https://github.com/rangeengine/Range-Engine/commit/55b622d))
-
 
 ## Misc changes
 - Organize Game Engine shaders (see [55e696c](https://github.com/rangeengine/Range-Engine/commit/55e696c))
