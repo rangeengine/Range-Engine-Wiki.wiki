@@ -81,3 +81,4 @@ Finally, color support in the interface is complete, as colors can also be custo
 - Fix libload with rasec and range files (see [a7635b6](https://github.com/rangeengine/Range-Engine/commit/a7635b6))
 - Fix for TBB Malloc Proxy (see [44df763](https://github.com/rangeengine/Range-Engine/commit/44df763))
 - Fix IK and TransformLocks not showing (see [906356a](https://github.com/rangeengine/Range-Engine/commit/906356a))
+- Fix crash when trying to use lamp data with shadows activated (see [76332f4](https://github.com/rangeengine/Range-Engine/commit/76332f4)
