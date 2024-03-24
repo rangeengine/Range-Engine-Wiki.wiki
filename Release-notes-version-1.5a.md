@@ -51,6 +51,16 @@ Feature request, parentRecursive provides a list of relationships and the last o
 
 Download Example: [ParentRecursive.range](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/examples/ParentRecursive.range)
 
+## World Sun Python
+It is now possible to access the world sun with **KX_Scene.worldSun**
+
+```py
+def start(self, args):
+    self.scene = logic.getCurrentScene() # CurrentScene(Scene)
+  
+    print(self.scene.worldSun) # get world sun
+```
+
 ## Interface icon color support
 
 Finally, color support in the interface is complete, as colors can also be customized in user preferences.
