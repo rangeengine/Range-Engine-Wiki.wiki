@@ -82,3 +82,4 @@ Finally, color support in the interface is complete, as colors can also be custo
 - Fix for TBB Malloc Proxy (see [44df763](https://github.com/rangeengine/Range-Engine/commit/44df763))
 - Fix IK and TransformLocks not showing (see [906356a](https://github.com/rangeengine/Range-Engine/commit/906356a))
 - Fix crash when trying to use lamp data with shadows activated (see [76332f4](https://github.com/rangeengine/Range-Engine/commit/76332f4))
+- Fix Crash when using fullscreen mode in standalone (see [ee3c888](https://github.com/rangeengine/Range-Engine/commit/ee3c888))
