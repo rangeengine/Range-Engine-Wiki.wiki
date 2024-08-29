@@ -1,0 +1,47 @@
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5b/Range_Engine1.5b.png)
+
+# Changes in Range Game Engine 1.5b
+
+## Input System
+New key mapping system has been added to this version. More flexible and with more options than the old system (logic.keyboard ...).
+
+This system is located in the userpreferences -> Input System tab.
+
+It works with three tables;
+- Input Maps: Table containing key combinations for each condition.
+- Input Table: Table containing all key calls.
+- Input Binding: Input binding is actually the key that will be pressed or the use of information such as joysticks, mouse position, etc.
+
+Also has some features for binding such as processors. Processors allow you to directly change the result of the value.
+
+The Input System is a great resource, if you want to learn more about how to use this tool, start with a [Video Tutorial Soon](www.youtube.com/@rangeengine).
+
+#<img src="" width=25% height=25%>+
+
+## setActionLayerSpeed
+Now possible to change the animation speed more precisely.
+
+<img src="" width=25% height=25%>
+
+## ToDO Feature
+ToDO
+
+```py
+python example
+```
+
+## Shaders changes
+ToDo
+
+## Bug Fixes
+- Fix Speaker SetSound (see [26d8174](https://github.com/rangeengine/Range-Engine/commit/26d8174))
+- Fix GHOST: Some fixes for fullscreen and windowed mode (Win32) (see [6bb0a9c](https://github.com/rangeengine/Range-Engine/commit/6bb0a9c))
+- Fix Text: Fix excessive use of RAM memory (see [3f8c3a7](https://github.com/rangeengine/Range-Engine/commit/3f8c3a7))
+- Fix missing texture color space options in Linux (see [1af2a39](https://github.com/rangeengine/Range-Engine/commit/1af2a39))
+- Fix Fix UI popup refresh (see [5f461da](https://github.com/rangeengine/Range-Engine/commit/5f461da))
+- Fix Animation Events: Fix replication problem (see [d0ded6e](https://github.com/rangeengine/Range-Engine/commit/d0ded6e))
+- Fix bug invisible objects (see [8612465](https://github.com/rangeengine/Range-Engine/commit/8612465))
+- Fix Speakers: Fix start init (see [64379f8](https://github.com/rangeengine/Range-Engine/commit/64379f8))
+- Fix GHOST Armature In Game (see [56dafe8](https://github.com/rangeengine/Range-Engine/commit/56dafe8))
+- Fix EventToString() in mouse.inputs (see [5084848](https://github.com/rangeengine/Range-Engine/commit/5084848))
+- Fix crash when trying to use lamp data with shadows activated (see [76332f4](https://github.com/rangeengine/Range-Engine/commit/76332f4))
