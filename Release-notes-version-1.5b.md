@@ -16,14 +16,33 @@ Also has some features for binding such as processors. Processors allow you to d
 
 The Input System is a great resource, if you want to learn more about how to use this tool, start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
-#<img src="" width=25% height=25%>+
+#<img src="" width=25% height=25%>
+
+## Sound Reverberation
+ToDO
 
 ## setActionLayerSpeed
 Now possible to change the animation speed more precisely.
 
 <img src="" width=25% height=25%>
 
-## ToDO Feature
+
+## Text Alignment Support
+ToDO
+
+## Logic Bricks Update
+ToDO
+
+## Sun Shadow Smooth ?
+ToDO
+
+## Invisible Object with LOD
+ToDO
+
+## setCustomMouse
+ToDO
+
+## getProcessorName
 ToDO
 
 ```py
@@ -35,6 +54,8 @@ ToDo
 
 ## Bug Fixes
 - Fix Speaker SetSound (see [26d8174](https://github.com/rangeengine/Range-Engine/commit/26d8174))
+- Fix Crash when using fullscreen mode in standalone (see [ee3c888](https://github.com/rangeengine/Range-Engine/commit/ee3c888))
+- Fix Libload: Fix libload occluders (see [cf6bfbd](https://github.com/rangeengine/Range-Engine/commit/cf6bfbd))
 - Fix GHOST: Some fixes for fullscreen and windowed mode (Win32) (see [6bb0a9c](https://github.com/rangeengine/Range-Engine/commit/6bb0a9c))
 - Fix Text: Fix excessive use of RAM memory (see [3f8c3a7](https://github.com/rangeengine/Range-Engine/commit/3f8c3a7))
 - Fix missing texture color space options in Linux (see [1af2a39](https://github.com/rangeengine/Range-Engine/commit/1af2a39))
