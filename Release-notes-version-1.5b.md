@@ -14,7 +14,7 @@ It works with three tables;
 
 Also has some features for binding such as processors. Processors allow you to directly change the result of the value.
 
-The Input System is a great resource, if you want to learn more about how to use this tool, start with a [Video Tutorial Soon](www.youtube.com/@rangeengine).
+The Input System is a great resource, if you want to learn more about how to use this tool, start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
 #<img src="" width=25% height=25%>+
 
