@@ -16,7 +16,7 @@ Also has some features for binding such as processors. Processors allow you to d
 
 The Input System is a great resource, if you want to learn more about how to use this tool, start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
-#<img src="" width=25% height=25%>
+<img src="" width=25% height=25%>
 
 ## Sound Reverberation
 ToDO
@@ -27,23 +27,48 @@ Now possible to change the animation speed more precisely.
 <img src="" width=25% height=25%>
 
 
-## Text Alignment Support
-ToDO
+## Text Object Update
+The use of text object is still important in range 1.5 for making GUI, so it received a cleanup and some improvements,
+Now bfont has been completely replaced for roboto-medium, there is no reference to bfont and bfont-mono in the source code.
+
+Added partial support for text alignment.
+
+<img src="" width=25% height=25%>
+
+It is now possible to add shadows to your texts, can change color and position.
+
+<img src="" width=25% height=25%>
 
 ## Logic Bricks Update
-ToDO
+Some improvements have been added, it is now possible to add color to bricks.
 
-## Sun Shadow Smooth ?
-ToDO
+<img src="" width=25% height=25%>
+
+And if you want to write down what each action does, you can now write it down on the sensor!
+
+<img src="" width=25% height=25%>
+
+## Sun Shadow Fade Out
+Shadow fade out has been implemented on the sun lamps, with this it is possible to make a fade between the end of the shadowmap, removing the ugly clip.
+
+<img src="" width=25% height=25%>
 
 ## Invisible Object with LOD
-ToDO
+LOD is essential for games, now it is possible to make the object invisible depending on the distance, this can save a lot of performance.
+
+<img src="" width=25% height=25%>
 
 ## setCustomMouse
-ToDO
+New python function to be able to change the mouse icon in game mode.
+
+<img src="" width=25% height=25%>
+
+```py
+python example
+```
 
 ## getProcessorName
-ToDO
+logic.getProcessorName() returns the processor name and GHz.
 
 ```py
 python example
