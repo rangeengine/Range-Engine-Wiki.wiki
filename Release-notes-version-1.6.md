@@ -1,6 +1,6 @@
 ![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5b/Range_Engine1.5b.png)
 
-# Changes in Range Game Engine 1.5b
+# Changes in Range Game Engine 1.6
 
 ## Input System
 New key mapping system has been added to this version. More flexible and with more options than the old system (logic.keyboard ...).
