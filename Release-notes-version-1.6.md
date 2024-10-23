@@ -2,6 +2,36 @@
 
 # Changes in Range Game Engine 1.6
 
+## New Physically Based Sky Shader
+
+ToDO
+
+<img src="" width=25% height=25%>
+
+## Atmospheric Height Fog
+
+ToDO
+
+<img src="" width=25% height=25%>
+
+## Viewport Custom Shaders
+
+ToDO
+
+<img src="" width=25% height=25%>
+
+## Foliage Shader Improved
+
+ToDO
+
+<img src="" width=25% height=25%>
+
+## Python 3.11
+
+ToDO
+
+<img src="" width=25% height=25%>
+
 ## Input System
 New key mapping system has been added to this version. More flexible and with more options than the old system (logic.keyboard ...).
 
