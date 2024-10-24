@@ -1,36 +1,56 @@
-![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5b/Range_Engine1.5b.png)
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RangeEngine1.6.png)
 
 # Changes in Range Game Engine 1.6
 
 ## New Physically Based Sky Shader
 
-ToDO
+A new PBR-based sky rendering system was added to the engine with more accurate simulation of light scattering (Rayleigh and Mie), resulting in smooth, realistic gradients, as seen in sunrises and sunsets.
 
 <img src="" width=25% height=25%>
 
+Stars were also introduced:
+
+<img src="" width=25% height=25%>
+
+They will be present in the new sky and the old one, you can return to the old sky by disabling the "atmospheric sky" option
+
+<img src="" width=25% height=25%>
+
+Sky interaction has also been improved on objects, giving a significant visual improvement.
+
+Before            |  After
+:-------------------------:|:-------------------------:
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/readme/GitHub_Readme1.png" width=50% height=50%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/readme/GitHub_Readme1.png" width=50% height=50%>
+
 ## Atmospheric Height Fog
 
-ToDO
+Height Fog was introduced to the engine, the behavior of fog is influenced by height and depth.
 
 <img src="" width=25% height=25%>
 
 ## Viewport Custom Shaders
 
-ToDO
+Finally, it is now possible to apply custom shaders to Range materials, this opens up a huge window of possibilities to change the look of games.
 
 <img src="" width=25% height=25%>
 
+ToDo
+
 ## Foliage Shader Improved
 
-ToDO
+Previously the foliage shader was designed for the movement of tree leaves, using it on grass and bushes could cause strange behavior. That's why a new option for grass has now been added. In addition to the movement, it has been improved with noise.
 
 <img src="" width=25% height=25%>
 
 ## Python 3.11
 
-ToDO
+Python has been updated to version 3.11, bringing new features and performance improvements.
 
 <img src="" width=25% height=25%>
+
+## AABB python
+
+AABB
 
 ## Input System
 New key mapping system has been added to this version. More flexible and with more options than the old system (logic.keyboard ...).
@@ -49,7 +69,7 @@ The Input System is a great resource, if you want to learn more about how to use
 <img src="" width=25% height=25%>
 
 ## Sound Reverberation
-ToDO
+Potato
 
 ## setActionLayerSpeed
 Now possible to change the animation speed more precisely.
