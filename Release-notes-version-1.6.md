@@ -6,33 +6,33 @@
 
 A new PBR-based sky rendering system was added to the engine with more accurate simulation of light scattering (Rayleigh and Mie), resulting in smooth, realistic gradients, as seen in sunrises and sunsets.
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 Stars were also introduced:
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 They will be present in the new sky and the old one, you can return to the old sky by disabling the "atmospheric sky" option
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 Sky interaction has also been improved on objects, giving a significant visual improvement.
 
 Before            |  After
 :-------------------------:|:-------------------------:
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/readme/GitHub_Readme1.png" width=50% height=50%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/readme/GitHub_Readme1.png" width=50% height=50%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
 
 ## Atmospheric Height Fog
 
 Height Fog was introduced to the engine, the behavior of fog is influenced by height and depth.
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 ## Viewport Custom Shaders
 
 Finally, it is now possible to apply custom shaders to Range materials, this opens up a huge window of possibilities to change the look of games.
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 ToDo
 
@@ -40,17 +40,18 @@ ToDo
 
 Previously the foliage shader was designed for the movement of tree leaves, using it on grass and bushes could cause strange behavior. That's why a new option for grass has now been added. In addition to the movement, it has been improved with noise.
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 ## Python 3.11
 
 Python has been updated to version 3.11, bringing new features and performance improvements.
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 ## AABB python
 
-AABB
+Now it is possible to access the BoundBox of objects via python.
+Access the API to see the parameters, or download this example.
 
 ## Input System
 New key mapping system has been added to this version. More flexible and with more options than the old system (logic.keyboard ...).
@@ -66,16 +67,26 @@ Also has some features for binding such as processors. Processors allow you to d
 
 The Input System is a great resource, if you want to learn more about how to use this tool, start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 ## Sound Reverberation
+
+ToDO
+
+Video Here
+
 Potato
+
+start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
 ## setActionLayerSpeed
 Now possible to change the animation speed more precisely.
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
+```py
+python example
+```
 
 ## Text Object Update
 The use of text object is still important in range 1.5 for making GUI, so it received a cleanup and some improvements,
@@ -83,45 +94,55 @@ Now bfont has been completely replaced for roboto-medium, there is no reference 
 
 Added partial support for text alignment.
 
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 It is now possible to add shadows to your texts, can change color and position.
 
-<img src="" width=25% height=25%>
-
-## Logic Bricks Update
-Some improvements have been added, it is now possible to add color to bricks.
-
-<img src="" width=25% height=25%>
-
-And if you want to write down what each action does, you can now write it down on the sensor!
-
-<img src="" width=25% height=25%>
-
-## Sun Shadow Fade Out
-Shadow fade out has been implemented on the sun lamps, with this it is possible to make a fade between the end of the shadowmap, removing the ugly clip.
-
-<img src="" width=25% height=25%>
-
-## Invisible Object with LOD
-LOD is essential for games, now it is possible to make the object invisible depending on the distance, this can save a lot of performance.
-
-<img src="" width=25% height=25%>
-
-## setCustomMouse
-New python function to be able to change the mouse icon in game mode.
-
-<img src="" width=25% height=25%>
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 ```py
 python example
 ```
 
-## getProcessorName
-logic.getProcessorName() returns the processor name and GHz.
+## Logic Bricks Update
+Some improvements have been added, it is now possible to add color to bricks.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+
+And if you want to write down what each action does, you can now write it down on the sensor!
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+
+## Sun Shadow Fade Out
+Shadow fade out has been implemented on the sun lamps, with this it is possible to make a fade between the end of the shadowmap, removing the ugly clip.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+
+## Invisible Object with LOD
+LOD is essential for games, now it is possible to make the object invisible depending on the distance, this can save a lot of performance.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+
+## setCustomMouse
+New python function to be able to change the mouse icon in game mode. In additional a new optional option to disable mipmap, so you can use pixelated cursors!
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+
+If you want to know how you can use this feature, download the example here
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
 
 ```py
-python example
+render.setCustomMouse(filepath, useMipMap)
+```
+
+## getProcessorName
+Returns the processor name and GHz.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=25%>
+
+```py
+logic.getProcessorName()
 ```
 
 ## Shaders changes
