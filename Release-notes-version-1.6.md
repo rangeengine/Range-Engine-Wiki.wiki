@@ -42,6 +42,18 @@ Previously the foliage shader was designed for the movement of tree leaves, usin
 
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
+## New Emit Shading
+
+Previously, any true emission color was simply the diffuse color emitted again, and the emission influence of a texture affected only the emission intensity.
+
+Now, the emission influence of a texture controls whether its rgb values are added to the material after lighting and shadow stage, allowing for independent (from diffuse) color emission.
+
+Before            |  After
+:-------------------------:|:-------------------------:
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+
+_Note: The old behavior still can be achieved with 'RGB to Intensity' options._
+
 ## Python 3.11
 
 Python has been updated to version 3.11, bringing new features and performance improvements.
@@ -51,7 +63,9 @@ Python has been updated to version 3.11, bringing new features and performance i
 ## AABB python
 
 Now it is possible to access the BoundBox of objects via python.
-Access the API to see the parameters, or download this example.
+Access the API to see the parameters, or download [this](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/examples/JoystickInputEvents.range) example.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 ## Input System
 New key mapping system has been added to this version. More flexible and with more options than the old system (logic.keyboard ...).
@@ -128,7 +142,7 @@ New python function to be able to change the mouse icon in game mode. In additio
 
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
-If you want to know how you can use this feature, download the example here
+If you want to know how you can use this feature, download the example [here](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/examples/JoystickInputEvents.range)
 
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
 
@@ -146,7 +160,7 @@ logic.getProcessorName()
 ```
 
 ## Shaders changes
-ToDo
+- Range: Additive Mist (see [b67f439](https://github.com/rangeengine/Range-Engine/commit/b67f439))
 
 ## Bug Fixes
 - Fix Speaker SetSound (see [26d8174](https://github.com/rangeengine/Range-Engine/commit/26d8174))
