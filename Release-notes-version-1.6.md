@@ -93,6 +93,11 @@ Potato
 
 start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
+## New Particle System
+Previously, to create particles it was necessary to create the system from scratch, now EasyEmit has been implemented in Range, completely rewritten and optimized, bug fixes and much more.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+
 ## setActionLayerSpeed
 Now possible to change the animation speed more precisely.
 
@@ -160,6 +165,7 @@ logic.getProcessorName()
 ```
 
 ## Shaders changes
+- Change blend mode to screen mode (see [3902956](https://github.com/rangeengine/Range-Engine/commit/3902956))
 - Range: Additive Mist (see [b67f439](https://github.com/rangeengine/Range-Engine/commit/b67f439))
 
 ## Bug Fixes
@@ -176,3 +182,4 @@ logic.getProcessorName()
 - Fix GHOST Armature In Game (see [56dafe8](https://github.com/rangeengine/Range-Engine/commit/56dafe8))
 - Fix EventToString() in mouse.inputs (see [5084848](https://github.com/rangeengine/Range-Engine/commit/5084848))
 - Fix crash when trying to use lamp data with shadows activated (see [76332f4](https://github.com/rangeengine/Range-Engine/commit/76332f4))
+- Fix Texture Mapping Not Update (see [a4fd5bf](https://github.com/rangeengine/Range-Engine/commit/a4fd5bf))
