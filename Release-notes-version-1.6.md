@@ -28,6 +28,18 @@ Height Fog was introduced to the engine, the behavior of fog is influenced by he
 
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
+## Post Processing Shaders
+
+Now we have post-processing shaders integrated into the engine, it works both in the viewport and in game mode! no more testing the game to see if it looks good or not.
+
+Bloom            |  Screen Space Reflections
+:-------------------------:|:-------------------------:
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+
+Tonemap            |  Light Scattering        |  Ambient Occlusion
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%> |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+
 ## Viewport Custom Shaders
 
 Finally, it is now possible to apply custom shaders to Range materials, this opens up a huge window of possibilities to change the look of games.
@@ -57,6 +69,24 @@ Before            |  After
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
 
 _Note: The old behavior still can be achieved with 'RGB to Intensity' options._
+
+## Custom Collider
+
+Custom Collider allows you to swap the collision mesh for another object, without actually having to duplicate it.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+
+## Decals Support
+
+The engine now supports decals
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+
+## Halo Material Support
+
+The engine now supports decals
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
 ## Python 3.11
 
