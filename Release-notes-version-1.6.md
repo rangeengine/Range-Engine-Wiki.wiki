@@ -94,6 +94,10 @@ Python has been updated to version 3.11, bringing new features and performance i
 
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
+## New components interface
+
+ToDO
+
 ## AABB python
 
 Now it is possible to access the BoundBox of objects via python.
