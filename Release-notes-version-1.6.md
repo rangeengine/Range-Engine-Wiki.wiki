@@ -1,4 +1,4 @@
-![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RangeEngine1.6.png)
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RangeEngine16Splash.png)
 
 # Changes in Range Game Engine 1.6
 
@@ -12,7 +12,7 @@ Stars were also introduced:
 
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
-They will be present in the new sky and the old one, you can return to the old sky by disabling the "atmospheric sky" option
+They will be present in the new sky and the old one, you can return to the old sky by disabling the "Atmospheric Sky" option
 
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
 
