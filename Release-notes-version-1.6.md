@@ -123,11 +123,11 @@ The Input System is a great resource, if you want to learn more about how to use
 
 ## Sound Reverberation
 
-ToDO
-
-Video Here
-
-Potato
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=BlxwGHnvy9Q">
+         <img src="https://img.youtube.com/vi/BlxwGHnvy9Q/0.jpg" style="width:75%;">
+      </a>
+</div>
 
 start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
