@@ -1,4 +1,4 @@
-![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RangeEngine16Splash.png)
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RangeEngine1.6.png)
 
 # Changes in Range Game Engine 1.6
 
@@ -6,21 +6,21 @@
 
 A new PBR-based sky rendering system was added to the engine with more accurate simulation of light scattering (Rayleigh and Mie), resulting in smooth, realistic gradients, as seen in sunrises and sunsets.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/NewSky.gif" width=75% height=50%>
 
 Stars were also introduced:
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/NewSkyStars.gif" width=75% height=50%>
 
 They will be present in the new sky and the old one, you can return to the old sky by disabling the "Atmospheric Sky" option
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/AtmosphericSky.gif" width=75% height=50%>
 
 Sky interaction has also been improved on objects, giving a significant visual improvement.
 
 Before            |  After
 :-------------------------:|:-------------------------:
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/Old_Sky_reflec_ob.gif" width=50% height=50%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/New_Sky_reflec.gif" width=50% height=50%>
 
 ## Atmospheric Height Fog
 
@@ -44,19 +44,16 @@ Tonemap            |  Light Scattering        |  Ambient Occlusion
 
 Finally, it is now possible to apply custom shaders to Range materials, this opens up a huge window of possibilities to change the look of games.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
-
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
-
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
-
+< | >
+:-------------------------:|:-------------------------:
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RayMarching02.gif" width=50% height=50%> | <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RayMarching01.gif" width=75% height=75%>
 _Created by Shane from [shadertoy](https://www.shadertoy.com/view/ltSSWD)._
 
 ## Foliage Shader Improved
 
 Previously the foliage shader was designed for the movement of tree leaves, using it on grass and bushes could cause strange behavior. That's why a new option for grass has now been added. In addition to the movement, it has been improved with noise.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/FoliageShader.gif" width=50% height=50%>
 
 ## New Emit Shading
 
@@ -66,7 +63,7 @@ Now, the emission influence of a texture controls whether its rgb values are add
 
 Before            |  After
 :-------------------------:|:-------------------------:
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/NewEmit_Old.gif" width=75% height=75%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/NewEmit_New.gif" width=75% height=75%>
 
 _Note: The old behavior still can be achieved with 'RGB to Intensity' options._
 
@@ -92,7 +89,7 @@ The engine now supports decals
 
 Python has been updated to version 3.11, bringing new features and performance improvements.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/Python.png" width=50% height=50%>
 
 ## New components interface
 
@@ -100,10 +97,13 @@ ToDO
 
 ## AABB python
 
-Now it is possible to access the BoundBox of objects via python.
-Access the API to see the parameters, or download [this](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/examples/JoystickInputEvents.range) example.
+Now it is possible to obtain the volume of objects
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/AABB.gif" width=25% height=25%>
+
+```py
+KX_BoundBox.volume
+```
 
 ## Input System
 New key mapping system has been added to this version. More flexible and with more options than the old system (logic.keyboard ...).
@@ -134,7 +134,7 @@ start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 ## New Particle System
 Previously, to create particles it was necessary to create the system from scratch, now EasyEmit has been implemented in Range, completely rewritten and optimized, bug fixes and much more.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/NewEasyEmit.gif" width=50% height=50%>
 
 ## setActionLayerSpeed
 Now possible to change the animation speed more precisely.
@@ -151,11 +151,12 @@ Now bfont has been completely replaced for roboto-medium, there is no reference 
 
 Added partial support for text alignment.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/TextParagraph.gif" width=50% height=50%>
 
 It is now possible to add shadows to your texts, can change color and position.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/TextShadows.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/TextShadows_loc.png" width=50% height=50%>
 
 ```py
 python example
@@ -164,11 +165,11 @@ python example
 ## Logic Bricks Update
 Some improvements have been added, it is now possible to add color to bricks.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/GE_LogicUpdate.gif" width=25% height=25%>
 
 And if you want to write down what each action does, you can now write it down on the sensor!
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/GE_LogicUpdate_Notes.png" width=25% height=25%>
 
 ## Sun Shadow Fade Out
 Shadow fade out has been implemented on the sun lamps, with this it is possible to make a fade between the end of the shadowmap, removing the ugly clip.
@@ -183,11 +184,11 @@ LOD is essential for games, now it is possible to make the object invisible depe
 ## setCustomMouse
 New python function to be able to change the mouse icon in game mode. In additional a new optional option to disable mipmap, so you can use pixelated cursors!
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/CustomMouse.gif" width=25% height=25%>
 
-If you want to know how you can use this feature, download the example [here](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.5a/examples/JoystickInputEvents.range)
+If you want to know how you can use this feature, download the example [here](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/examples/CustomMouseCursor_Example.zip)
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/CustomMouse_Example.gif" width=50% height=50%>
 
 ```py
 render.setCustomMouse(filepath, useMipMap)
@@ -196,7 +197,7 @@ render.setCustomMouse(filepath, useMipMap)
 ## getProcessorName
 Returns the processor name and GHz.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/getProcessorName.png" width=50% height=25%>
 
 ```py
 logic.getProcessorName()
