@@ -26,7 +26,7 @@ Before            |  After
 
 Height Fog was introduced to the engine, the behavior of fog is influenced by height and depth.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/HeightFog.png" width=50% height=50%>
 
 ## Post Processing Shaders
 
@@ -34,11 +34,11 @@ Now we have post-processing shaders integrated into the engine, it works both in
 
 Bloom            |  Screen Space Reflections
 :-------------------------:|:-------------------------:
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/bloom.png" width=75% height=75%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/ssr.png" width=75% height=75%>
 
 Tonemap            |  Light Scattering        |  Ambient Occlusion
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>  |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%> |  <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/tonemaps.png" width=75% height=75%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/lightscattering.png" width=75% height=75%> |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/ao.png" width=75% height=75%>
 
 ## Viewport Custom Shaders
 
@@ -77,7 +77,7 @@ Custom Collider allows you to swap the collision mesh for another object, withou
 
 The engine now supports decals
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/decal.gif" width=25% height=25%>
 
 ## Halo Material Support
 
