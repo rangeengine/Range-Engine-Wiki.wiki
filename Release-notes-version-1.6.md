@@ -20,7 +20,7 @@ Sky interaction has also been improved on objects, giving a significant visual i
 
 Before            |  After
 :-------------------------:|:-------------------------:
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/Old_Sky_reflec_ob.gif" width=50% height=50%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/New_Sky_reflec.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/Old_Sky_reflec_ob.gif" width=55% height=55%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/New_Sky_reflec.gif" width=50% height=50%>
 
 ## Atmospheric Height Fog
 
@@ -38,7 +38,7 @@ Bloom            |  Screen Space Reflections
 
 Tonemap            |  Light Scattering        |  Ambient Occlusion
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/tonemaps.png" width=75% height=75%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/lightscattering.png" width=75% height=75%> |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/ao.png" width=75% height=75%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/tonemaps.png" width=80% height=80%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/lightscattering.png" width=80% height=80%> |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/ao.png" width=80% height=80%>
 
 ## Viewport Custom Shaders
 
@@ -46,14 +46,14 @@ Finally, it is now possible to apply custom shaders to Range materials, this ope
 
 < | >
 :-------------------------:|:-------------------------:
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RayMarching02.gif" width=50% height=50%> | <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RayMarching01.gif" width=75% height=75%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RayMarching02.gif" width=60% height=60%> | <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RayMarching01.gif" width=75% height=75%>
 _Created by Shane from [shadertoy](https://www.shadertoy.com/view/ltSSWD)._
 
 ## Foliage Shader Improved
 
 Previously the foliage shader was designed for the movement of tree leaves, using it on grass and bushes could cause strange behavior. That's why a new option for grass has now been added. In addition to the movement, it has been improved with noise.
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/FoliageShader.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/FoliageShader.gif" width=75% height=75%>
 
 ## New Emit Shading
 
@@ -71,19 +71,21 @@ _Note: The old behavior still can be achieved with 'RGB to Intensity' options._
 
 Custom Collider allows you to swap the collision mesh for another object, without actually having to duplicate it.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/CustomCollider.gif" width=50% height=50%>
 
 ## Decals Support
 
 The engine now supports decals
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/decal.gif" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/decal.gif" width=50% height=50%>
 
 ## Halo Material Support
 
 The engine now supports decals
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/HaloSupport.gif" width=50% height=50%>
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/HaloOption.png" width=50% height=50%>
 
 ## Python 3.11
 
@@ -99,7 +101,7 @@ ToDO
 
 Now it is possible to obtain the volume of objects
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/AABB.gif" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/AABB.gif" width=50% height=50%>
 
 ```py
 KX_BoundBox.volume
@@ -119,7 +121,7 @@ Also has some features for binding such as processors. Processors allow you to d
 
 The Input System is a great resource, if you want to learn more about how to use this tool, start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/InputSystem.png" width=50% height=50%>
 
 ## Sound Reverberation
 
@@ -139,7 +141,7 @@ Previously, to create particles it was necessary to create the system from scrat
 ## setActionLayerSpeed
 Now possible to change the animation speed more precisely.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/SetActionLayerSpeed.gif" width=75% height=75%>
 
 ```py
 python example
@@ -174,12 +176,14 @@ And if you want to write down what each action does, you can now write it down o
 ## Sun Shadow Fade Out
 Shadow fade out has been implemented on the sun lamps, with this it is possible to make a fade between the end of the shadowmap, removing the ugly clip.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/SunShadowFade.gif" width=50% height=50%>
 
 ## Invisible Object with LOD
 LOD is essential for games, now it is possible to make the object invisible depending on the distance, this can save a lot of performance.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=25% height=25%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/Lodi.gif" width=50% height=50%>
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/Lodi_loc.png" width=25% height=25%>
 
 ## setCustomMouse
 New python function to be able to change the mouse icon in game mode. In additional a new optional option to disable mipmap, so you can use pixelated cursors!
@@ -188,7 +192,7 @@ New python function to be able to change the mouse icon in game mode. In additio
 
 If you want to know how you can use this feature, download the example [here](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/examples/CustomMouseCursor_Example.zip)
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/CustomMouse_Example.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/CustomMouse_Example.gif" width=75% height=75%>
 
 ```py
 render.setCustomMouse(filepath, useMipMap)
