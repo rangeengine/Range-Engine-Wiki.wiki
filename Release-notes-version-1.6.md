@@ -42,7 +42,7 @@ Tonemap            |  Light Scattering        |  Ambient Occlusion
 
 ## Viewport Custom Shaders
 
-Finally, it is now possible to apply custom shaders to Range materials, this opens up a huge window of possibilities to change the look of games.
+Finally, it is now possible to apply custom shaders to Range materials, this opens up a huge window of possibilities.
 
 < | >
 :-------------------------:|:-------------------------:
@@ -75,13 +75,13 @@ Custom Collider allows you to swap the collision mesh for another object, withou
 
 ## Decals Support
 
-The engine now supports decals
+The engine now supports decals.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/decal.gif" width=50% height=50%>
 
 ## Halo Material Support
 
-The engine now supports decals
+Halo offers another method of rendering as if vertices were points.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/HaloSupport.gif" width=50% height=50%>
 
@@ -95,11 +95,39 @@ Python has been updated to version 3.11, bringing new features and performance i
 
 ## New components interface
 
-ToDO
+New look of components has been implemented with support for submenus.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/ComponentsInterface.png" width=50% height=50%>
+
+```py
+from Range import *
+from collections import OrderedDict
+
+class Component(types.KX_PythonComponent):
+    # Put your arguments here of the format ("key", default_value).
+    # These values are exposed to the UI.
+    args = OrderedDict({
+    "C_Icons"                           : "PROP_ON",
+    
+    "C_Header/Header Name Here/BLENDER" : True,
+    "SomeBool" : False,
+    "SomeInt" : 0
+    
+    })
+    
+    def awake(self, args):
+        ...
+
+    def start(self, args):
+        ...
+        
+    def update(self):
+        ...
+```
 
 ## AABB python
 
-Now it is possible to obtain the volume of objects
+Now it is possible to obtain the volume of objects.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/AABB.gif" width=50% height=50%>
 
@@ -123,15 +151,61 @@ The Input System is a great resource, if you want to learn more about how to use
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/InputSystem.png" width=50% height=50%>
 
-## Sound Reverberation
+## Sound Effects
 
+A feature highly requested by the community, Range now supports sound effects, so far it only has reverberation but new effects will be added in the future.
+
+check the example video [here](https://www.youtube.com/watch?v=BlxwGHnvy9Q) or click on the image bellow.
 <div align="left">
       <a href="https://www.youtube.com/watch?v=BlxwGHnvy9Q">
-         <img src="https://img.youtube.com/vi/BlxwGHnvy9Q/0.jpg" style="width:75%;">
+         <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/Soundeffects.png" width=50% height=50%>
       </a>
 </div>
 
-start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
+At moment only Speaker supports sound effects, it does not work using only the AUD library.
+
+```py
+KX_Speaker.SetEffect(type=aud.AUDIO_EFFECT_REVERB, filter=aud.AUDIO_FILTER_INVALID) # Set Effect and Filter
+KX_Speaker.GetActiveEffect() # Get Active Sound Effect
+KX_Speaker.GetActiveEffectFilter() # Active Filter Effect
+
+KX_Speaker.RemoveEffect() # Removes active effect.
+
+# Parameters
+
+KX_Speaker.reverb_density
+KX_Speaker.reverb_diffusion
+KX_Speaker.reverb_gain
+KX_Speaker.reverb_decay_time
+KX_Speaker.reverb_decay_hf_ratio
+KX_Speaker.reverb_reflections_gain
+KX_Speaker.reverb_reflections_delay
+KX_Speaker.reverb_late_reverb_gain
+KX_Speaker.reverb_late_reverb_delay
+KX_Speaker.reverb_air_absorption_gain_hf
+KX_Speaker.reverb_room_rolloff_factor
+KX_Speaker.reverb_decay_limit_hf
+
+KX_Speaker.filter_gain
+KX_Speaker.filter_gainlf
+KX_Speaker.filter_gainhf
+```
+
+See full documentation [here](https://rangeengine.tech/api/16/html/index.html)
+
+There is also an example to [download](https://rangeengine.tech/store/products/id=010) on the website to implement the Sound Effect in your games quickly and practically.
+
+Start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
+
+## Real-Time Mesh Creation
+
+It is now possible to create meshes in real time with KX_MeshBuilder. We are used this feature to make a MineClone as an example. But that doesn't apply to just that, do whatever you imagine.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/realtimeMeshCreation_Mineclone.png" width=50% height=50%>
+
+See full documentation [here](https://rangeengine.tech/api/16/html/index.html)
+
+Start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
 ## New Particle System
 Previously, to create particles it was necessary to create the system from scratch, now EasyEmit has been implemented in Range, completely rewritten and optimized, bug fixes and much more.
@@ -144,7 +218,7 @@ Now possible to change the animation speed more precisely.
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/SetActionLayerSpeed.gif" width=75% height=75%>
 
 ```py
-python example
+KX_GameObject.setActionLayerSpeed(Layer, Speed)
 ```
 
 ## Text Object Update
@@ -159,10 +233,6 @@ It is now possible to add shadows to your texts, can change color and position.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/TextShadows.gif" width=50% height=50%>
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/TextShadows_loc.png" width=50% height=50%>
-
-```py
-python example
-```
 
 ## Logic Bricks Update
 Some improvements have been added, it is now possible to add color to bricks.
