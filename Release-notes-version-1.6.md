@@ -40,6 +40,8 @@ Tonemap            |  Light Scattering        |  Ambient Occlusion
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/tonemaps.png" width=80% height=80%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/lightscattering.png" width=80% height=80%> |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/ao.png" width=80% height=80%>
 
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/shaders_loc.gif" width=25% height=25%>
+
 ## Viewport Custom Shaders
 
 Finally, it is now possible to apply custom shaders to Range materials, this opens up a huge window of possibilities.
@@ -78,6 +80,10 @@ Custom Collider allows you to swap the collision mesh for another object, withou
 The engine now supports decals.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/decal.gif" width=50% height=50%>
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/Decals_Example.gif" width=50% height=50%>
+
+download the example [here](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/examples/Range_Decals_Example.range).
 
 ## Halo Material Support
 
@@ -203,7 +209,10 @@ It is now possible to create meshes in real time with KX_MeshBuilder. We are use
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/realtimeMeshCreation_Mineclone.png" width=50% height=50%>
 
-See full documentation [here](https://rangeengine.tech/api/16/html/index.html)
+download the example [here](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/examples/MeshBuilder_Example.range).
+This example contains the basics of creating a quad with meshbuilder and applying texture.
+
+See full documentation [here](https://rangeengine.tech/api/16/html/api/Range.types.KX_MeshBuilder.html#KX_MeshBuilder).
 
 Start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
@@ -211,6 +220,8 @@ Start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 Previously, to create particles it was necessary to create the system from scratch, now EasyEmit has been implemented in Range, completely rewritten and optimized, bug fixes and much more.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/NewEasyEmit.gif" width=50% height=50%>
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/ParticleSystem.gif" width=50% height=50%>
 
 ## setActionLayerSpeed
 Now possible to change the animation speed more precisely.
