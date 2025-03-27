@@ -205,7 +205,7 @@ Start with a [Video Tutorial Soon](https://www.youtube.com/@rangeengine/videos).
 
 ## Real-Time Mesh Creation
 
-It is now possible to create meshes in real time with KX_MeshBuilder. We are used this feature to make a MineClone as an example. But that doesn't apply to just that, do whatever you imagine.
+It is now possible to create meshes in real time with KX_MeshBuilder. We used this feature to make a "MineClone" as an example. But that doesn't apply to just that, do whatever you imagine.
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/realtimeMeshCreation_Mineclone.png" width=50% height=50%>
 
