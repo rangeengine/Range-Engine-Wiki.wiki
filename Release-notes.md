@@ -1,5 +1,6 @@
-## RanGE Version 1.6
-[Release notes 1.6](https://github.com/RafaelTavars/Range-Engine-Wiki/wiki/Release-notes-version-1.6)
+## RanGE Version 1.6 / Rev (LTS)
+- 📌[Release notes 1.6 Rev 1 (LTS)](https://github.com/RafaelTavars/Range-Engine-Wiki/wiki/Release-notes-version-1.6rev1)
+- 📄[Release notes 1.6](https://github.com/RafaelTavars/Range-Engine-Wiki/wiki/Release-notes-version-1.6)
 
 ## RanGE Version 1.5a
 [Release notes 1.5a](https://github.com/RafaelTavars/Range-Engine-Wiki/wiki/Release-notes-version-1.5a)
