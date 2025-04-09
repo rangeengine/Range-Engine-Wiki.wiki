@@ -1,0 +1,44 @@
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RangeEngine1.6.png)
+
+# Changes in Range Game Engine 1.6 Rev1
+
+## Cascaded Shadow Maps
+
+A crucial technique for rendering high-quality shadows in large-scale environments, balancing performance and detail across varying distances from the camera.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=75% height=50%>
+
+We took a slightly different approach to the implementation to maintain project compatibility, but the idea is the same.
+Here's how the cascades are typically structured:
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+
+- 🔴 Red Cascade (Near / Smallest):
+Covers the closest area to the camera. Uses the highest resolution to capture fine shadow details (e.g., character feet, nearby objects).
+
+- 🟢 Green Cascade (Mid-range / Medium):
+Covers the middle distance from the camera. Balances resolution and coverage. Typically used for buildings, terrain, or objects a few meters away.
+
+- 🔵 Blue Cascade (Far / Largest):
+Covers the furthest visible region. Uses lower resolution to save memory and processing power. Shadows are less detailed but still provide depth and realism in the distance.
+
+Its usage is straightforward:
+
+- Debug:
+Enables the CSM debug view (works during runtime as well). Useful for visualizing the cascade distribution and adjustments.
+
+- Cascade Proportion:
+Defines the percentage of the camera frustum each cascade will cover.
+For example, setting it to 0.250 | 0.250 means the Red and Green cascades will each occupy 25% of the frustum, while the Blue cascade will cover the remaining 50%.
+Enable the Debug option to visualize these proportions better.
+
+- CSM Size (Medium | Low):
+Defines the shadow map resolution for the Green (Medium) and Blue (Low) cascades.
+The Red cascade uses the resolution set by the Size option in the Shadow Quality tab.
+
+- CSM Shadow (Soft | Bias):
+These settings are the same as those found in the Shadow Quality tab, but applied individually to each cascade.
+This allows for more precise tuning and control over shadow softness and bias per cascade.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+
