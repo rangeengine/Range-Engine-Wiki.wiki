@@ -45,7 +45,7 @@ This allows for more precise tuning and control over shadow softness and bias pe
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
 
 ## Minor Interface Redesing
-Mudamos um pouco o desing da Engine para parecer mais limpo. apos a versão 2.0 essa mudança sera mais drastica.
+
 
 ## PostFX improvements
 
