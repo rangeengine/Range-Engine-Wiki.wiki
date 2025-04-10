@@ -2,8 +2,6 @@
 
 # Changes in Range Game Engine 1.6 Rev1
 
-## Minor
-
 ## Cascaded Shadow Maps
 
 A crucial technique for rendering high-quality shadows in large-scale environments, balancing performance and detail across varying distances from the camera.
@@ -44,11 +42,21 @@ This allows for more precise tuning and control over shadow softness and bias pe
 
 <img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
 
-## Minor Interface Redesing
+## Minor Interface Redesign
+We've made some small changes to the engine's interface to give it a cleaner look. A more significant redesign is planned for after version 2.0.
 
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
 
 ## PostFX improvements
+We've enhanced the post-processing effects. SSR has received major quality improvements and more advanced optimizations. Additionally, a new SSAO-based Global Illumination system has been added.
 
-## Cascaded Shadow Maps
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+
+## Frametime improvements
+We've made significant improvements to the engine's frame timing, profiler, and delta time stability. These systems are now much more reliable. Additionally, issues related to unusually high service time have been fixed.
+
+<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
 
 ## Bug Fixes
+- Fix Foliage Shader with geometry instancing (see [934c24c](https://github.com/rangeengine/Range-Engine/commit/934c24c))
+- Fix atmospheric sky color (see [39590da](https://github.com/rangeengine/Range-Engine/commit/39590da))
