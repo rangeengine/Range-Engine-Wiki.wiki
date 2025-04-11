@@ -1,4 +1,4 @@
-![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6/RangeEngine1.6.png)
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/RangeEngine1.6Rev1.png)
 
 # Changes in Range Game Engine 1.6 Rev1
 
@@ -6,12 +6,12 @@
 
 A crucial technique for rendering high-quality shadows in large-scale environments, balancing performance and detail across varying distances from the camera.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=75% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/CSM_Show.gif" width=50% height=50%>
 
 We took a slightly different approach to the implementation to maintain project compatibility, but the idea is the same.
 Here's how the cascades are typically structured:
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/CSM_Debug.png" width=50% height=50%>
 
 - 🔴 Red Cascade (Near / Smallest):
 Covers the closest area to the camera. Uses the highest resolution to capture fine shadow details (e.g., character feet, nearby objects).
@@ -40,22 +40,26 @@ The Red cascade uses the resolution set by the Size option in the Shadow Quality
 These settings are the same as those found in the Shadow Quality tab, but applied individually to each cascade.
 This allows for more precise tuning and control over shadow softness and bias per cascade.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/CSM.png" width=50% height=50%>
 
 ## Minor Interface Redesign
 We've made some small changes to the engine's interface to give it a cleaner look. A more significant redesign is planned for after version 2.0.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/MinorDesign.gif" width=50% height=50%>
 
 ## PostFX improvements
 We've enhanced the post-processing effects. SSR has received major quality improvements and more advanced optimizations. Additionally, a new SSAO-based Global Illumination system has been added.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+Before            |  After
+:-------------------------:|:-------------------------:
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/SSR_Before.gif" width=75% height=75%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/SSR_After.gif" width=75% height=75%>
 
 ## Frametime improvements
 We've made significant improvements to the engine's frame timing, profiler, and delta time stability. These systems are now much more reliable. Additionally, issues related to unusually high service time have been fixed.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+Before            |  After
+:-------------------------:|:-------------------------:
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/Frametime_Before.gif" width=100% height=100%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/Frametime_After.gif" width=100% height=100%>
 
 ## Bug Fixes
 - Fix Foliage Shader with geometry instancing (see [934c24c](https://github.com/rangeengine/Range-Engine/commit/934c24c))
