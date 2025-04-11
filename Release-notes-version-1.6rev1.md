@@ -48,7 +48,7 @@ We've made some small changes to the engine's interface to give it a cleaner loo
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/MinorDesign.gif" width=50% height=50%>
 
 ## PostFX improvements
-We've enhanced the post-processing effects. SSR has received major quality improvements and more advanced optimizations. Additionally, a new SSAO-based Global Illumination system has been added.
+We've enhanced the post-processing effects. SSR has received major quality improvements and more advanced optimizations. Additionally, a new Screen Space Irradiance system has been added.
 
 Before            |  After
 :-------------------------:|:-------------------------:
