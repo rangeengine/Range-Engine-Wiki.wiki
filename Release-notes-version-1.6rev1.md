@@ -40,7 +40,7 @@ The Red cascade uses the resolution set by the Size option in the Shadow Quality
 These settings are the same as those found in the Shadow Quality tab, but applied individually to each cascade.
 This allows for more precise tuning and control over shadow softness and bias per cascade.
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/CSM.png" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/CSM.png" width=30% height=30%>
 
 ## Minor Interface Redesign
 We've made some small changes to the engine's interface to give it a cleaner look. A more significant redesign is planned for after version 2.0.
@@ -48,11 +48,15 @@ We've made some small changes to the engine's interface to give it a cleaner loo
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/MinorDesign.gif" width=50% height=50%>
 
 ## PostFX improvements
-We've enhanced the post-processing effects. SSR has received major quality improvements and more advanced optimizations. Additionally, a new Screen Space Irradiance system has been added.
+We've enhanced the post-processing effects. SSR has received major quality improvements and more advanced optimizations.
 
 Before            |  After
 :-------------------------:|:-------------------------:
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/SSR_Before.gif" width=75% height=75%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/SSR_After.gif" width=75% height=75%>
+
+Additionally, a new Screen Space Irradiance system has been added.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/SSI.gif" width=50% height=50%>
 
 ## Frametime improvements
 We've made significant improvements to the engine's frame timing, profiler, and delta time stability. These systems are now much more reliable. Additionally, issues related to unusually high service time have been fixed.
