@@ -2,6 +2,12 @@
 
 # Changes in Range Game Engine 1.6 Rev1
 
+## Debug Mode improvements
+
+Debug Mode has been improved! It now features a new 3D gizmo for moving, rotating, and scaling objects (hold Left Shift and Ctrl to scale). There are new tabs, menu design enhancements, a brand-new object handling menu, and much more!
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/DebugMode.gif" width=75% height=75%>
+
 ## Cascaded Shadow Maps
 
 A crucial technique for rendering high-quality shadows in large-scale environments, balancing performance and detail across varying distances from the camera.
