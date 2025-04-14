@@ -62,7 +62,7 @@ Before            |  After
 
 Additionally, a new Screen Space Irradiance system has been added.
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/SSI.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/SSI.gif" width=75% height=75%>
 
 ## Frametime improvements
 We've made significant improvements to the engine's frame timing, profiler, and delta time stability. These systems are now much more reliable. Additionally, issues related to unusually high service time have been fixed.
