@@ -71,6 +71,19 @@ Before            |  After
 :-------------------------:|:-------------------------:
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/Frametime_Before.gif" width=100% height=100%>  |  <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/Frametime_After.gif" width=100% height=100%>
 
+## Height Mist Update
+
+You can now control the mist using Python, along with several improvements for better performance and flexibility.
+
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/MistUpdate.gif" width=50% height=50%>
+
+```py
+def start(self, args):
+    self.object.scene.world.mistColor = (1,0, 0.8, 0.8)
+    self.object.scene.world.mistHeight = 1.0
+    self.object.scene.world.mistDensity = 1.0
+```
+
 ## Bug Fixes
 - Fix Foliage Shader with geometry instancing (see [934c24c](https://github.com/rangeengine/Range-Engine/commit/934c24c))
 - Fix atmospheric sky color (see [39590da](https://github.com/rangeengine/Range-Engine/commit/39590da))
