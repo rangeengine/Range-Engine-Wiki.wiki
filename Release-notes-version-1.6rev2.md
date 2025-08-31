@@ -12,3 +12,16 @@
 
 ## Range Shader Library for custom shaders
 ## Add OBJECT_COLOR in Vertex stage
+## Mipmap per texture
+## RecastNavigation Update
+
+# Misc additions
+add "debug" option for rayCastTo (see [4931893](https://github.com/rangeengine/Range-Engine/commit/4931893))
+
+## Bug Fixes
+- Fix penumbra shadow box (see [c936095](https://github.com/rangeengine/Range-Engine/commit/c936095))
+- Fix Animation are not affected by timescale (see [39590da](https://github.com/rangeengine/Range-Engine/commit/39590da))
+- Fix AnimationEvents multi-layer actions (see [5588cd7](https://github.com/rangeengine/Range-Engine/commit/5588cd7))
+- Fix crash with replicated objects (see [63f92ed](https://github.com/rangeengine/Range-Engine/commit/63f92ed))
+- Fix saveGlobalDict (see [35293e8](https://github.com/rangeengine/Range-Engine/commit/35293e8))
+- Fix crash loadGlobalDict in Runtime (see [0085c71](https://github.com/rangeengine/Range-Engine/commit/0085c71))
