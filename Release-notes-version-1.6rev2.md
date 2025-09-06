@@ -11,6 +11,39 @@
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev1/CSM_Show.gif" width=75% height=75%>
 
 ## Range Shader Library for custom shaders
+
+```glsl
+// Simulates UV coordinate offset to create parallax effect (depth in textures).
+vec2 getParallax(sampler2D tex, vec2 uv, float steps, float strength)
+
+// Computes the normal of a vertex from its position (often used for lighting).
+vec3 computeNormal(vec3 vert)
+
+// Applies a normal map to the base normal, adjusting its intensity.
+vec3 normalMap(vec3 normal, float strength)
+
+// Samples from a sprite sheet divided into columns and rows, selecting a specific frame.
+vec4 textureSprite(sampler2D tex, vec2 uv, int cols, int rows, float frame)
+
+// Samples texture using spherical mapping (useful for reflections and environment maps).
+vec4 textureSpherical(sampler2D tex, vec3 dir)
+
+// Applies a matcap (material capture) texture, simulating surface reflections.
+vec4 textureMatcap(sampler2D tex, vec3 dir)
+
+// Blends projections on 3 axes (X, Y, Z) to map a texture onto objects without UVs.
+vec4 textureTriplanar(sampler2D tex, vec3 pos, float shap)
+
+// Extracts height/derivative information from a texture to simulate bump mapping.
+vec3 textureBump(sampler2D tex, vec2 uv)
+
+// Samples a cubemap texture, often used for reflections or skyboxes.
+vec4 textureCube(sampler2D tex, vec3 dir)
+
+// Applies dithering to transparency (alpha) to smooth transitions and avoid banding.
+void alphaDither(float ap)
+
+```
 ## Add OBJECT_COLOR in Vertex stage
 ## Mipmap per texture
 ## RecastNavigation Update
