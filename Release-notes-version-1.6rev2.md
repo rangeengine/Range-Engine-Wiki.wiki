@@ -17,7 +17,9 @@
 
 # Misc additions
 Added "debug" option for rayCastTo (see [4931893](https://github.com/rangeengine/Range-Engine/commit/4931893))
+
 New Dither 16x16 for penumbra shadows (see [2faf0bb](https://github.com/rangeengine/Range-Engine/commit/2faf0bb))
+
 Sun Size for Dynamic Sky (see [2faf0bb](https://github.com/rangeengine/Range-Engine/commit/2faf0bb))
 
 ## Bug Fixes
