@@ -33,7 +33,7 @@ To use simply include in the first line:
 #include RangeLib
 ```
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/RangeLib.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/RangeLib.gif" width=75% height=75%>
 
 Available functions:
 
