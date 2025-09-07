@@ -21,7 +21,7 @@ API Changes:
 ## New UV Grid plus
 UV grid optimized for game development, now showing texture size with a cleaner design.
 
-<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/NewUVGrid.gif" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/NewUVGrid.gif" width=75% height=75%>
 
 ## Range Shader Library for custom shaders
 
