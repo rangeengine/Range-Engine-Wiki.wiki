@@ -1,4 +1,4 @@
-![](https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg)
+![](https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/RangeEngine1.6Rev2.png)
 
 # Changes in Range Game Engine 1.6 Rev2
 
@@ -6,10 +6,13 @@
 
 By popular demand, this allows you to run your game in borderless windowed mode, combining the immersion of full screen with the convenience of windowed mode. Ideal for quickly switching between applications without losing performance or stability.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/BordelessWindow.png" width=25% height=25%>
 
 API Changes:
 ```py
+# Old:
+- render.setFullScreen(True) # Enable/Disable
+# New:
 - render.setFullScreen(render.KX_WINDOW) # Window Screen
 - render.setFullScreen(render.KX_WINDOW_FULLSCREEN) # FullScreen
 - render.setFullScreen(render.KX_WINDOW_BORDERLESS) # Bordeless Window Screen
@@ -18,7 +21,7 @@ API Changes:
 ## New UV Grid plus
 UV grid optimized for game development, now showing texture size with a cleaner design.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/NewUVGrid.gif" width=50% height=50%>
 
 ## Range Shader Library for custom shaders
 
@@ -30,7 +33,7 @@ To use simply include in the first line:
 #include RangeLib
 ```
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/RangeLib.png" width=25% height=25%>
 
 Available functions:
 
@@ -69,13 +72,13 @@ void alphaDither(float ap);
 ## Mipmap per texture
 Added per-texture mipmap support, with the option to adjust the mipmap individually and anisotropic filtering. Useful for preserving sharpness in pixelated textures and graphics.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/MipmapPerTexture.gif" width=50% height=50%>
 
 ## RecastNavigation Update
 
 Updated integration with RecastNavigation, improving performance and stability. New features will be added in future versions of Range Engine.
 
-<img src="https://github.com/rangeengine/rangeengine.github.io/blob/site/img/store/wip.jpg" width=50% height=50%>
+<img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/RecastNavigationLogo.png" width=15% height=15%>
 
 # Misc additions
 - Added UV2 and UV3 for custom shaders (see [6b4cab1](https://github.com/rangeengine/Range-Engine/commit/6b4cab1))
