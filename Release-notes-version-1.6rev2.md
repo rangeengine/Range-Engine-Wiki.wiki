@@ -31,7 +31,7 @@ A new, unique library has been integrated into the Range Engine, providing usefu
 To use simply include in the first line:
 
 ```glsl
-#include RangeLib
+#define RangeLib
 ```
 
 <img src="https://github.com/rangeengine/Range-Engine-Wiki/blob/main/releasenotes/1.6rev2/RangeLib.gif" width=75% height=75%>
