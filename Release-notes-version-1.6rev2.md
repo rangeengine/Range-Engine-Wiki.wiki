@@ -49,7 +49,7 @@ vec3 computeNormal(vec3 vert);
 vec3 normalMap(vec3 normal, float strength);
 
 // Samples from a sprite sheet divided into columns and rows, selecting a specific frame.
-vec4 textureSprite(sampler2D tex, vec2 uv, int cols, int rows, float frame);
+vec4 textureSprite(sampler2D tex, vec2 uv, int cols, int rows, float frame, bool use /* Use sprite interpolation */);
 
 // Samples texture using spherical mapping (useful for reflections and environment maps).
 vec4 textureSpherical(sampler2D tex, vec3 dir);
